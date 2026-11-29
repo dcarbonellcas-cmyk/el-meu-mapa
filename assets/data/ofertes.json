@@ -1,16 +1,16 @@
 {
-  "checkedAt": "2026-11-28T22:31:50.823Z",
+  "checkedAt": "2026-11-29T22:46:22.428Z",
   "sources": {
     "feinaActiva": {
       "state": "ok",
-      "updatedAt": "2026-11-28T22:31:50.823Z",
+      "updatedAt": "2026-11-29T22:46:22.428Z",
       "count": 181,
       "reviewed": 718,
       "url": "https://feinaactiva.gencat.cat/search/offers/list?jobCategory=08"
     },
     "sepe": {
       "state": "error",
-      "attemptedAt": "2026-11-28T22:31:50.823Z",
+      "attemptedAt": "2026-11-29T22:46:22.428Z",
       "message": "fetch failed"
     }
   },
