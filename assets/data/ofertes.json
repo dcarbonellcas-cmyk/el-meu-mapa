@@ -1,20 +1,56 @@
 {
-  "checkedAt": "2026-11-29T22:46:22.428Z",
+  "checkedAt": "2026-12-01T07:08:59.341Z",
   "sources": {
     "feinaActiva": {
       "state": "ok",
-      "updatedAt": "2026-11-29T22:46:22.428Z",
-      "count": 181,
+      "updatedAt": "2026-12-01T07:08:59.341Z",
+      "count": 180,
       "reviewed": 718,
       "url": "https://feinaactiva.gencat.cat/search/offers/list?jobCategory=08"
     },
     "sepe": {
       "state": "error",
-      "attemptedAt": "2026-11-29T22:46:22.428Z",
+      "attemptedAt": "2026-12-01T07:08:59.341Z",
       "message": "fetch failed"
     }
   },
   "jobs": [
+    {
+      "id": "fa_FA92329946",
+      "title": "COORDINADOR/A DE OCIO / TARDES / TARRAGONA",
+      "school": "EULEN.SA",
+      "city": "TARRAGONA - TARRAGONÈS - 43001 TARRAGONA",
+      "source": "Feina Activa",
+      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92329946",
+      "snippet": "¡Hola! Buscamos una persona para dinamizar el Chiringuito de la Rambla de Tarragona, un espacio destinado a niños donde se desarrollan actividades lúdicas y socioeducativas vinculadas a la igualdad de género, la corresponsabilidad y la coeducación. ¿Buscas un trabajo a tiempo parcial en horario de tardes? ¿Aportas form",
+      "created": "1796047784704",
+      "expires": "2027-02-28T14:09:44.704Z",
+      "automatic": true
+    },
+    {
+      "id": "fa_FA92329897",
+      "title": "MONITORS /MONITORES DE LLEURE",
+      "school": "Centre de formació",
+      "city": "BARCELONA - BARCELONÈS - 08041 BARCELONA",
+      "source": "Feina Activa",
+      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92329897",
+      "snippet": "Busquem monitors/monitores de menjador escolar i extraescolars per incorporar-se al nostre equip educatiu durant l'espai del migdia i tardes. La persona seleccionada s'encarregarà de la supervisió, dinamització i atenció dels infants durant el servei de dinar i el temps d'esbarjo posterior, promovent hàbits saludables ",
+      "created": "1796036297203",
+      "expires": "2027-02-28T10:58:17.203Z",
+      "automatic": true
+    },
+    {
+      "id": "fa_FA92329850",
+      "title": "EDUCADOR/A SOCIAL",
+      "school": "Associació l'Esquitx",
+      "city": "BARCELONA - BARCELONÈS - 08003 BARCELONA",
+      "source": "Feina Activa",
+      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92329850",
+      "snippet": "L'Associació l'Esquitx som una entitat sense ànim de lucre, declarada d'utilitat pública l'any 2014, que des del 1985 treballem al barri del Casc Antic de Barcelona acompanyant infants i famílies. El nostre objectiu és promoure el desenvolupament integral dels infants, oferint un espai educatiu, de confiança i de creix",
+      "created": "1796023801198",
+      "expires": "2027-02-28T07:30:01.198Z",
+      "automatic": true
+    },
     {
       "id": "fa_FA92329814",
       "title": "MONITOR/MONITORA REFORÇ ESCOLAR TARDES-GAVÀ (BAIX LLOBREGAT)",
@@ -637,18 +673,6 @@
       "snippet": "Precisem incorporar a monitors/monitores per menjadors escolars per cobrir suplències de dies puntuals, baixes mèdiques i/o permisos en centre ubicat a Tiana. Cerquem perfils polivalents que puguin estar a qualsevol curs d' infantil i primària.",
       "created": "1793783605019",
       "expires": "2027-02-02T09:13:25.016Z",
-      "automatic": true
-    },
-    {
-      "id": "fa_FA92328199",
-      "title": "PERSONAL DE MONITORATGE DE LLEURE- RIUDOMS (TARRAGONA)",
-      "school": "FABRA FORMACIÓ S.L.",
-      "city": "TARRAGONA - BAIX CAMP - 43330 RIUDOMS",
-      "source": "Feina Activa",
-      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92328199",
-      "snippet": "Busquem monitors/es de lleure per realització d'activitats de lleure destinades a infants i joves.",
-      "created": "1793780434201",
-      "expires": "2027-02-02T08:20:34.198Z",
       "automatic": true
     },
     {
@@ -2020,18 +2044,6 @@
       "automatic": true
     },
     {
-      "id": "fa_FA92324510",
-      "title": "MONITORS/MONITORES DE MENJADORS ESCOLARS (SUPLÈNCIES) VALLES",
-      "school": "TENO CATERING",
-      "city": "BARCELONA - VALLÈS ORIENTAL - 08150 PARETS DEL VALLÈS",
-      "source": "Feina Activa",
-      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92324510",
-      "snippet": "Precisem incorporar a monitors/monitores per menjadors escolars per cobrir suplències de dies puntuals, baixes mèdiques i/o permisos en centres ubicats en la zona del Vallès (La Garriga, Parets). Cerquem perfils polivalents que puguin estar a qualsevol curs d' infantil i primària.",
-      "created": "1789032662841",
-      "expires": "2026-12-09T09:31:02.840Z",
-      "automatic": true
-    },
-    {
       "id": "fa_FA92324503",
       "title": "MONITORS/MONITORES DE MENJADOR (ESPLUGUES)",
       "school": "Com a casa menjadors escolars S.L",
@@ -2161,30 +2173,6 @@
       "snippet": "T'agrada treballar amb infants i vols formar part del seu creixement i educació en el temps de lleure? T'estem buscant! Horari concentrat i compatible: Treballaràs en una franja aproximada de 12.50 h a 15.00 h, de dilluns a divendres. Per la Zona de Sant Martí. És un horari ideal i molt compacte, perfecte per combinar ",
       "created": "1788516728205",
       "expires": "2026-12-03T10:12:08.204Z",
-      "automatic": true
-    },
-    {
-      "id": "fa_FA92323693",
-      "title": "MONITORS/MONITORES DE MENJADOR ESCOLAR CURS 26-27 (BARCELONA)",
-      "school": "TENO CATERING",
-      "city": "BARCELONA - BARCELONÈS - 08028 BARCELONA",
-      "source": "Feina Activa",
-      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92323693",
-      "snippet": "Precisem incorporar monitors/monitores de menjador escolar per cobrir places estables en un centre escolar ubicat a Barcelona capital (zona Les Corts).",
-      "created": "1788258359819",
-      "expires": "2026-11-30T10:25:59.818Z",
-      "automatic": true
-    },
-    {
-      "id": "fa_FA92323668",
-      "title": "MONITOR/A MENJADOR ESCOLAR",
-      "school": "Carmelites el Vendrell",
-      "city": "TARRAGONA - BAIX PENEDÈS - 43700 VENDRELL, EL",
-      "source": "Feina Activa",
-      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92323668",
-      "snippet": "Estem buscant un/a monitor/a de menjador per incorporar-se al nostre equip. La persona seleccionada serà responsable de supervisar i dinamitzar el temps de menjador, assegurant-se que els infants gaudeixin d’un entorn segur, respectuós i educatiu. És una oportunitat ideal per a persones apassionades per l’educació i am",
-      "created": "1788252315260",
-      "expires": "2026-11-30T08:45:15.259Z",
       "automatic": true
     }
   ]
