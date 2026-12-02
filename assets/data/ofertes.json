@@ -1,24 +1,108 @@
 {
-  "checkedAt": "2026-12-01T07:08:59.341Z",
+  "checkedAt": "2026-12-02T14:00:16.083Z",
   "sources": {
     "feinaActiva": {
       "state": "ok",
-      "updatedAt": "2026-12-01T07:08:59.341Z",
-      "count": 180,
-      "reviewed": 718,
+      "updatedAt": "2026-12-02T14:00:16.083Z",
+      "count": 185,
+      "reviewed": 736,
       "url": "https://feinaactiva.gencat.cat/search/offers/list?jobCategory=08"
     },
     "sepe": {
       "state": "error",
-      "attemptedAt": "2026-12-01T07:08:59.341Z",
+      "attemptedAt": "2026-12-02T14:00:16.083Z",
       "message": "fetch failed"
     }
   },
   "jobs": [
     {
+      "id": "fa_FA92330103",
+      "title": "MONITOR/MONITORA DE TRANSORT ESCOLAR. INICI CABRERA DE MAR A MATARÓ",
+      "school": "PONREC",
+      "city": "BARCELONA - MARESME - 08349 CABRERA DE MAR",
+      "source": "Feina Activa",
+      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330103",
+      "snippet": "Es necessita un/a monitor/monitora de transport escolar. Inici Cabrera de Mar a Mataró.",
+      "created": "1796217096940",
+      "expires": "2027-03-02T13:11:36.940Z",
+      "automatic": true
+    },
+    {
+      "id": "fa_FA92330086",
+      "title": "PROFESSORS/PROFESSORES D'ANGLÈS D'EXTRAESCOLARS/AUX. CONVERSA - RIELLS I VIABREA",
+      "school": "Advance Language Training Services, S.L.",
+      "city": "GIRONA - SELVA - 17404 RIELLS I VIABREA",
+      "source": "Feina Activa",
+      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330086",
+      "snippet": "Es necessiten professors/professores d'Anglès d'extraescolars i auxiliar de conversa.",
+      "created": "1796208663707",
+      "expires": "2027-03-02T10:51:03.707Z",
+      "automatic": true
+    },
+    {
+      "id": "fa_FA92330039",
+      "title": "PERSONAL DE MONITORATGE DE CORRETORNS",
+      "school": "Empresa d'Educació i lleure infantil",
+      "city": "BARCELONA - BARCELONÈS - 08041 BARCELONA",
+      "source": "Feina Activa",
+      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330039",
+      "snippet": "Se sol·liciten monitors/monitores de corretorns per cobrir suplències en el servei de menjador escolar.",
+      "created": "1796199582862",
+      "expires": "2027-03-02T08:19:42.862Z",
+      "automatic": true
+    },
+    {
+      "id": "fa_FA92329997",
+      "title": "VETLLADORS/ES ESPAI MIGDIA (SANT ANDREU DE LA BARCA)",
+      "school": "Com a casa menjadors escolars S.L",
+      "city": "BARCELONA - BAIX LLOBREGAT - 08740 SANT ANDREU DE LA BARCA",
+      "source": "Feina Activa",
+      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92329997",
+      "snippet": "Es necessiten vetlladors/es per l'espai de migdia",
+      "created": "1796129536133",
+      "expires": "2027-03-01T12:52:16.133Z",
+      "automatic": true
+    },
+    {
+      "id": "fa_FA92329996",
+      "title": "MONITOR/MONITORA TRANSPORT ESCOLAR RUTA MALGRAT DE MAR- PALAFOLLS",
+      "school": "PONREC",
+      "city": "BARCELONA - MARESME - 08380 MALGRAT DE MAR",
+      "source": "Feina Activa",
+      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92329996",
+      "snippet": "Es necessita un/a monitor/monitora de transport escolar ruta Malgrat de Mar-Palafolls",
+      "created": "1796129409448",
+      "expires": "2027-03-01T12:50:09.448Z",
+      "automatic": true
+    },
+    {
+      "id": "fa_09202633480",
+      "title": "DINAMITZADORS/ES MENJADORS ESCOLARS",
+      "school": "Oficina de Treball del SOC",
+      "city": "GIRONA - GIRONÈS - 17190 SALT",
+      "source": "Feina Activa",
+      "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202633480",
+      "snippet": "Persones amb titulació mínima de Graduat en ESO i empadronades a Salt (requisit imprescindible), amb interès per l'àmbit educatiu i la dinamització d'infants. La seva funció serà donar suport als monitors i monitores de menjador en l'atenció, supervisió i dinamització de les activitats durant l'espai de migdia. Detalls",
+      "created": "1796114291630",
+      "expires": "2027-03-01T08:38:11.630Z",
+      "automatic": true
+    },
+    {
+      "id": "fa_FA92329950",
+      "title": "MONITORS/MONITORES DE MENJADORS ESCOLARS (SUPLÈNCIES) VALLES",
+      "school": "TENO CATERING",
+      "city": "BARCELONA - VALLÈS ORIENTAL - 08150 PARETS DEL VALLÈS",
+      "source": "Feina Activa",
+      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92329950",
+      "snippet": "Precisem incorporar a monitors/monitores per menjadors escolars per cobrir suplències de dies puntuals, baixes mèdiques i/o permisos en centres ubicats en la zona del Vallès (La Garriga, Parets). Cerquem perfils polivalents que puguin estar a qualsevol curs d' infantil i primària.",
+      "created": "1796110904205",
+      "expires": "2027-03-01T07:41:44.204Z",
+      "automatic": true
+    },
+    {
       "id": "fa_FA92329946",
       "title": "COORDINADOR/A DE OCIO / TARDES / TARRAGONA",
-      "school": "EULEN.SA",
+      "school": "",
       "city": "TARRAGONA - TARRAGONÈS - 43001 TARRAGONA",
       "source": "Feina Activa",
       "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92329946",
@@ -318,7 +402,7 @@
     {
       "id": "fa_FA92329296",
       "title": "MONITORES/AS DE LUDOTECA (TARRAGONA)",
-      "school": "EULEN.SA",
+      "school": "",
       "city": "TARRAGONA - TARRAGONÈS - 43001 TARRAGONA",
       "source": "Feina Activa",
       "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92329296",
@@ -1192,18 +1276,6 @@
       "automatic": true
     },
     {
-      "id": "fa_FA92326764",
-      "title": "TÈCNICS/ES EN EDUCACIÓ INFANTIL (TEI) – EQUIP DE CORRETORNS (IMEB)",
-      "school": "",
-      "city": "BARCELONA - BARCELONÈS - 08001 BARCELONA",
-      "source": "Feina Activa",
-      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92326764",
-      "snippet": "Hola! T’apassiona la cura dels més petits i vols impactar positivament en el seu entorn educatiu? A EULEN Serveis Sociosanitaris busquem Tècnics/es en Educació Infantil (TEI) per integrar-se al nostre equip de suport educatiu de les Escoles Bressol Municipals de Barcelona (IMEB). Busquem professionals en format correto",
-      "created": "1791965557133",
-      "expires": "2027-01-12T08:12:37.129Z",
-      "automatic": true
-    },
-    {
       "id": "fa_FA92326743",
       "title": "MONITORS/MONITORES DE MENJADOR (HOSPITALET)",
       "school": "Com a casa menjadors escolars S.L",
@@ -1561,18 +1633,6 @@
       "snippet": "Diverjoc busca incorporar un/a Coordinador/a d’activitats extraescolars per a un centre educatiu de Badalona La persona seleccionada serà responsable de la coordinació i supervisió de les activitats extraescolars, així com del seguiment de l’equip de monitors/es i de la comunicació amb el centre educatiu. Busquem una p",
       "created": "1790678065919",
       "expires": "2026-12-28T10:34:25.918Z",
-      "automatic": true
-    },
-    {
-      "id": "fa_FA92325769",
-      "title": "MONITOR/MONITORA DE MENJADOR",
-      "school": "INSTITUCIO BALMES SCCL",
-      "city": "BARCELONA - BAIX LLOBREGAT - 08830 SANT BOI DE LLOBREGAT",
-      "source": "Feina Activa",
-      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92325769",
-      "snippet": "Busquem incorporar un/a Monitor/monitora de Menjador per a una escola d'educació especial que atén alumnat amb necessitats educatives d'àmbit motriu i intel·lectual. La persona seleccionada s'encarregarà de l'atenció directa durant l'horari de migdia, garantint un espai segur, educatiu i adaptat. A més, la persona cont",
-      "created": "1790674396671",
-      "expires": "2026-12-28T09:33:16.671Z",
       "automatic": true
     },
     {
