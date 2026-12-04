@@ -1,20 +1,56 @@
 {
-  "checkedAt": "2026-12-03T18:20:59.136Z",
+  "checkedAt": "2026-12-04T23:24:57.716Z",
   "sources": {
     "feinaActiva": {
       "state": "ok",
-      "updatedAt": "2026-12-03T18:20:59.136Z",
-      "count": 185,
-      "reviewed": 719,
+      "updatedAt": "2026-12-04T23:24:57.716Z",
+      "count": 184,
+      "reviewed": 721,
       "url": "https://feinaactiva.gencat.cat/search/offers/list?jobCategory=08"
     },
     "sepe": {
       "state": "error",
-      "attemptedAt": "2026-12-03T18:20:59.136Z",
+      "attemptedAt": "2026-12-04T23:24:57.716Z",
       "message": "fetch failed"
     }
   },
   "jobs": [
+    {
+      "id": "fa_FA92330268",
+      "title": "PROFESSOR/PROFESSORA D’ANGLÈS EXTRAESCOLAR – MALGRAT DE MAR",
+      "school": "EMPRESA SECTOR EDUCACIÓ",
+      "city": "BARCELONA - MARESME - 08380 MALGRAT DE MAR",
+      "source": "Feina Activa",
+      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330268",
+      "snippet": "Busquem un/a professor/professora d’anglès per impartir activitats extraescolars en una escola de Malgrat de Mar, adreçades a alumnes d’educació infantil i primària. Les activitats es desenvoluparan mitjançant una metodologia lúdica, dinàmica i participativa, adaptada a l’edat i al nivell dels alumnes.",
+      "created": "1796391447634",
+      "expires": "2027-03-04T13:37:27.634Z",
+      "automatic": true
+    },
+    {
+      "id": "fa_FA92330260",
+      "title": "EDUCADOR/A SOCIAL",
+      "school": "Associació l'Esquitx",
+      "city": "BARCELONA - BARCELONÈS - 08003 BARCELONA",
+      "source": "Feina Activa",
+      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330260",
+      "snippet": "L'Associació l'Esquitx som una entitat sense ànim de lucre, declarada d'utilitat pública l'any 2014, que des del 1985 treballem al barri del Casc Antic de Barcelona acompanyant infants i famílies. El nostre objectiu és promoure el desenvolupament integral dels infants, oferint un espai educatiu, de confiança i de creix",
+      "created": "1796390675142",
+      "expires": "2027-03-04T13:24:35.142Z",
+      "automatic": true
+    },
+    {
+      "id": "fa_FA92330255",
+      "title": "MONITOR/MONITORA ESPAI MIGDIA ESCOLA A CANOVELLES",
+      "school": "SANED",
+      "city": "BARCELONA - VALLÈS ORIENTAL - 08420 CANOVELLES",
+      "source": "Feina Activa",
+      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330255",
+      "snippet": "Es precisa un/a monitor/monitora de menjador escolar pel curs 2026-27.",
+      "created": "1796386336287",
+      "expires": "2027-03-04T12:12:16.287Z",
+      "automatic": true
+    },
     {
       "id": "fa_FA92330186",
       "title": "INTEGRADOR/A SOCIAL PEL CENTRE OBERT INFANTIL AL BARRI DEL RAVAL (BARCELONA)",
@@ -112,18 +148,6 @@
       "automatic": true
     },
     {
-      "id": "fa_09202633480",
-      "title": "DINAMITZADORS/ES MENJADORS ESCOLARS",
-      "school": "Oficina de Treball del SOC",
-      "city": "GIRONA - GIRONÈS - 17190 SALT",
-      "source": "Feina Activa",
-      "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202633480",
-      "snippet": "Persones amb titulació mínima de Graduat en ESO i empadronades a Salt (requisit imprescindible), amb interès per l'àmbit educatiu i la dinamització d'infants. La seva funció serà donar suport als monitors i monitores de menjador en l'atenció, supervisió i dinamització de les activitats durant l'espai de migdia. Detalls",
-      "created": "1796114291630",
-      "expires": "2027-03-01T08:38:11.630Z",
-      "automatic": true
-    },
-    {
       "id": "fa_FA92329950",
       "title": "MONITORS/MONITORES DE MENJADORS ESCOLARS (SUPLÈNCIES) VALLES",
       "school": "TENO CATERING",
@@ -157,18 +181,6 @@
       "snippet": "Busquem monitors/monitores de menjador escolar i extraescolars per incorporar-se al nostre equip educatiu durant l'espai del migdia i tardes. La persona seleccionada s'encarregarà de la supervisió, dinamització i atenció dels infants durant el servei de dinar i el temps d'esbarjo posterior, promovent hàbits saludables ",
       "created": "1796036297203",
       "expires": "2027-02-28T10:58:17.203Z",
-      "automatic": true
-    },
-    {
-      "id": "fa_FA92329850",
-      "title": "EDUCADOR/A SOCIAL",
-      "school": "Associació l'Esquitx",
-      "city": "BARCELONA - BARCELONÈS - 08003 BARCELONA",
-      "source": "Feina Activa",
-      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92329850",
-      "snippet": "L'Associació l'Esquitx som una entitat sense ànim de lucre, declarada d'utilitat pública l'any 2014, que des del 1985 treballem al barri del Casc Antic de Barcelona acompanyant infants i famílies. El nostre objectiu és promoure el desenvolupament integral dels infants, oferint un espai educatiu, de confiança i de creix",
-      "created": "1796023801198",
-      "expires": "2027-02-28T07:30:01.198Z",
       "automatic": true
     },
     {
@@ -373,18 +385,6 @@
       "snippet": "Empresa important de restauració col·lectiva cerca un/a Monitor/monitora de menjador per a una escola a JUNEDA: Es valorarà disposar de certificat de discapacitat superior al 33%. Aramark valorarà la idoneïtat de les candidatures segons l’experiència i les capacitats aportades, garantint l’equitat i la igualtat d’oport",
       "created": "1795508596737",
       "expires": "2027-02-22T08:23:16.737Z",
-      "automatic": true
-    },
-    {
-      "id": "fa_FA92329466",
-      "title": "EDUCADOR/A SIEI",
-      "school": "Col.legi Sant Marc de Sarrià",
-      "city": "BARCELONA - BARCELONÈS - 08017 BARCELONA",
-      "source": "Feina Activa",
-      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92329466",
-      "snippet": "Busquem un/a educador/a per jornada completa, 30 h setmanals com educador/a SIEI (infantil, primària i ESO) a un centre concertat d'una sola línia.",
-      "created": "1795508036142",
-      "expires": "2027-02-22T08:13:56.142Z",
       "automatic": true
     },
     {
@@ -637,18 +637,6 @@
       "snippet": "Busquem Monitor/a d'Activitats Aquàtiques (amb titulació de socorrista) per incorporar-se al nostre equip durant tot el curs (fins al juny). Jornada: els dissabtes de 10:00 h a 13:30 h, per impartir classes de nadons (de 10:00 h a 12:00 h) i de natació infantil i primària fins a 3r (de 12:00 h a 13:00 h).",
       "created": "1794394278747",
       "expires": "2027-02-09T10:51:18.743Z",
-      "automatic": true
-    },
-    {
-      "id": "fa_FA92328685",
-      "title": "DOCENT DE CATALÀ - AULA D'ACOLLIDA I PROGRAMA ÀGORA",
-      "school": "Noima",
-      "city": "GIRONA - GARROTXA - 17800 OLOT",
-      "source": "Feina Activa",
-      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92328685",
-      "snippet": "Contribuir al desenvolupament lingüístic, acadèmic i personal de les persones participants dels programes formatius de NOIMA, mitjançant la impartició de formació en llengua catalana i el suport educatiu en projectes orientats a la inclusió i a la prevenció de l'abandonament escolar.",
-      "created": "1794387183699",
-      "expires": "2027-02-09T08:53:03.696Z",
       "automatic": true
     },
     {
