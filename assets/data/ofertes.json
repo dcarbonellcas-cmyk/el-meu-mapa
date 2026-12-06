@@ -1,16 +1,16 @@
 {
-  "checkedAt": "2026-12-05T22:44:44.248Z",
+  "checkedAt": "2026-12-06T22:51:10.355Z",
   "sources": {
     "feinaActiva": {
       "state": "ok",
-      "updatedAt": "2026-12-05T22:44:44.248Z",
-      "count": 184,
+      "updatedAt": "2026-12-06T22:51:10.355Z",
+      "count": 182,
       "reviewed": 721,
       "url": "https://feinaactiva.gencat.cat/search/offers/list?jobCategory=08"
     },
     "sepe": {
       "state": "error",
-      "attemptedAt": "2026-12-05T22:44:44.248Z",
+      "attemptedAt": "2026-12-06T22:51:10.355Z",
       "message": "fetch failed"
     }
   },
@@ -2197,30 +2197,6 @@
       "snippet": "Des de Nascor Formació cerquem incorporar un/a monitor/monitora de transport escolar per acompanyar i supervisar l'alumnat durant els trajectes d'anada i tornada del centre educatiu. Busquem una persona responsable, atenta i amb habilitats per treballar amb infants i joves, que contribueixi a garantir un trajecte segur",
       "created": "1788852005414",
       "expires": "2026-12-07T07:20:05.413Z",
-      "automatic": true
-    },
-    {
-      "id": "fa_FA92324121",
-      "title": "MONITORS/ES D’EXTRAESCOLARS DE MECANOGRAFIA I ROBÒTICA PER GIRONA I VOLTANTS",
-      "school": "MECA CENTRE S.L.",
-      "city": "GIRONA - GIRONÈS - 17001 GIRONA",
-      "source": "Feina Activa",
-      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92324121",
-      "snippet": "Es necessiten monitors/es d’extraescolars de mecanografia i robòtica a escoles de Girona i voltants.",
-      "created": "1788765237168",
-      "expires": "2026-12-06T07:13:57.167Z",
-      "automatic": true
-    },
-    {
-      "id": "fa_FA92324120",
-      "title": "MONITOR/A ACTIVITATS EXTRAESCOLARS - ARBÚCIES",
-      "school": "MECA CENTRE S.L.",
-      "city": "GIRONA - SELVA - 17240 ARBÚCIES",
-      "source": "Feina Activa",
-      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92324120",
-      "snippet": "Cerquem un/a monitor/a. Candidat/a per impartir activitats extraescolars de robòtica educativa per a nens i nenes de primària. De tracte afable amb dots per la docència i amb responsabilitat pel treball amb nens i nenes.",
-      "created": "1788765081452",
-      "expires": "2026-12-06T07:11:21.452Z",
       "automatic": true
     }
   ]
