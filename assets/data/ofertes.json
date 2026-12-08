@@ -1,20 +1,44 @@
 {
-  "checkedAt": "2026-12-06T22:51:10.355Z",
+  "checkedAt": "2026-12-08T05:16:52.015Z",
   "sources": {
     "feinaActiva": {
       "state": "ok",
-      "updatedAt": "2026-12-06T22:51:10.355Z",
-      "count": 182,
-      "reviewed": 721,
+      "updatedAt": "2026-12-08T05:16:52.015Z",
+      "count": 179,
+      "reviewed": 677,
       "url": "https://feinaactiva.gencat.cat/search/offers/list?jobCategory=08"
     },
     "sepe": {
       "state": "error",
-      "attemptedAt": "2026-12-06T22:51:10.355Z",
+      "attemptedAt": "2026-12-08T05:16:52.015Z",
       "message": "fetch failed"
     }
   },
   "jobs": [
+    {
+      "id": "fa_FA92330318",
+      "title": "PERSONAL TÈCNIC SUPERIOR EN EDUCACIÓ INFANTIL (TEI) – EQUIP DE SUPORT I CORRETORNS A ESCOLES BRESSOL (SANTS-MONTJUÏC)",
+      "school": "EULEN.SA",
+      "city": "BARCELONA - BARCELONÈS - 08038 BARCELONA",
+      "source": "Feina Activa",
+      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330318",
+      "snippet": "Impulsa la teva trajectòria a l'educació viva de Sants-Montjuïc! Hola! Tens vocació per la petita infància i vols formar part de la xarxa pública d'escoles bressol de Barcelona? A Grup EULEN (Àrea Sociosanitària) obrim convocatòria per incorporar 3 professionals d'Educació Infantil (TEI) a l'equip de suport i corretorn",
+      "created": "1796649944964",
+      "expires": "2027-03-07T13:25:44.964Z",
+      "automatic": true
+    },
+    {
+      "id": "fa_FA92330317",
+      "title": "TÈCNICS/QUES EN EDUCACIÓ INFANTIL -CORRETORNS- ESCOLA BRESSOL (CIUTAT VELLA)",
+      "school": "",
+      "city": "BARCELONA - BARCELONÈS - 08001 BARCELONA",
+      "source": "Feina Activa",
+      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330317",
+      "snippet": "Suma el teu talent a l'educació pública de petita infància A Grup EULEN (Àrea Sociosanitària) t'oferim l'oportunitat de formar part d'un dels projectes educatius més consolidats i reconeguts de la ciutat: la xarxa d'Escoles Bressol Municipals de Barcelona. El servei de Suport Educatiu i Corretorns al Districte de Ciuta",
+      "created": "1796646464628",
+      "expires": "2027-03-07T12:27:44.628Z",
+      "automatic": true
+    },
     {
       "id": "fa_FA92330268",
       "title": "PROFESSOR/PROFESSORA D’ANGLÈS EXTRAESCOLAR – MALGRAT DE MAR",
@@ -253,18 +277,6 @@
       "snippet": "Es precisa un/a Vetllador d'espai migdia pel curs 2026-27.",
       "created": "1795606522396",
       "expires": "2027-02-23T11:35:22.396Z",
-      "automatic": true
-    },
-    {
-      "id": "fa_FA92329610",
-      "title": "MONITOR/MONITORA I/O TÈCNIC/A ESPORTIU/IVA",
-      "school": "AULA MAGNA TARRAGONA SL",
-      "city": "TARRAGONA - TARRAGONÈS - 43005 TARRAGONA",
-      "source": "Feina Activa",
-      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92329610",
-      "snippet": "Es necessita un/a Monitor/monitora i/o tècnic/a per fer l’acompanyament i planificar rutes de mòduls professionals del cicle formatiu mitjà en Guia en el medi natural i de temps de lleure",
-      "created": "1795606435079",
-      "expires": "2027-02-23T11:33:55.079Z",
       "automatic": true
     },
     {
@@ -1192,18 +1204,6 @@
       "automatic": true
     },
     {
-      "id": "fa_FA92326927",
-      "title": "MONITOR/MONITORA ESPAI MIGDIA ESCOLA A CANOVELLES",
-      "school": "SANED",
-      "city": "BARCELONA - VALLÈS ORIENTAL - 08420 CANOVELLES",
-      "source": "Feina Activa",
-      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92326927",
-      "snippet": "Es precisa un/a monitor/monitora de menjador escolar pel curs 2026-27. Per reforç i suplencies.",
-      "created": "1792067563926",
-      "expires": "2027-01-13T12:32:43.914Z",
-      "automatic": true
-    },
-    {
       "id": "fa_FA92326925",
       "title": "MONITOR/MONITORA DE LLEURE",
       "school": "Institució escolar",
@@ -1261,18 +1261,6 @@
       "snippet": "Busquem monitors/es i professors/es per impartir tallers d’estudi i reforç escolar a alumnes d’educació primària i secundària en centres educatius de la zona de Palafrugell.",
       "created": "1791980621596",
       "expires": "2027-01-12T12:23:41.592Z",
-      "automatic": true
-    },
-    {
-      "id": "fa_FA92326775",
-      "title": "EDUCADORS/ES INFANTILS (SUBSTITUCIONS)",
-      "school": "",
-      "city": "BARCELONA - BARCELONÈS - 08024 BARCELONA",
-      "source": "Feina Activa",
-      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92326775",
-      "snippet": "¡Hola! Vols guanyar experiència en Educació Infantil mentre continues estudiant? A EULEN Serveis Sociosanitaris incorporem educadors/es infantils per a cobrir substitucions puntuals al servei de suport educatiu de les Escoles Bressol Municipals de Barcelona (IMEB) als districtes d'Horta - Guinardó, Sants - Montjuïc, Sa",
-      "created": "1791970346831",
-      "expires": "2027-01-12T09:32:26.825Z",
       "automatic": true
     },
     {
@@ -2173,30 +2161,6 @@
       "snippet": "Cerquem un/a monitor/monitora. Candidat/a per impartir activitats extraescolars de mecanografia i/o robòtica educativa per a nens i nenes de primària. De tracte afable amb dots per la docència i amb responsabilitat pel treball amb nens i nenes.",
       "created": "1788941269921",
       "expires": "2026-12-08T08:07:49.920Z",
-      "automatic": true
-    },
-    {
-      "id": "fa_FA92324265",
-      "title": "MONITORS/MONITORES DE MIGDIA",
-      "school": "ASSOCIACIO DIVERJOC FONT D'EN FARGAS",
-      "city": "BARCELONA - BARCELONÈS - 08041 BARCELONA",
-      "source": "Feina Activa",
-      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92324265",
-      "snippet": "Busquem monitors/monitores de menjador escolar per incorporar-se al nostre equip educatiu durant l'espai del migdia. La persona seleccionada s'encarregarà de la supervisió, dinamització i atenció dels infants durant el servei de dinar i el temps d'esbarjo posterior, promovent hàbits saludables i una bona convivència.",
-      "created": "1788857473317",
-      "expires": "2026-12-07T08:51:13.316Z",
-      "automatic": true
-    },
-    {
-      "id": "fa_FA92324233",
-      "title": "MONITOR/MONITORA DE TRANSPORT ESCOLAR A BARCELONA",
-      "school": "Nascor Formación SLU",
-      "city": "BARCELONA - BARCELONÈS - 08011 BARCELONA",
-      "source": "Feina Activa",
-      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92324233",
-      "snippet": "Des de Nascor Formació cerquem incorporar un/a monitor/monitora de transport escolar per acompanyar i supervisar l'alumnat durant els trajectes d'anada i tornada del centre educatiu. Busquem una persona responsable, atenta i amb habilitats per treballar amb infants i joves, que contribueixi a garantir un trajecte segur",
-      "created": "1788852005414",
-      "expires": "2026-12-07T07:20:05.413Z",
       "automatic": true
     }
   ]
