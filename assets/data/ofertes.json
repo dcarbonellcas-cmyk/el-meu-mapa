@@ -1,16 +1,16 @@
 {
-  "checkedAt": "2026-12-08T05:16:52.015Z",
+  "checkedAt": "2026-12-09T01:58:47.214Z",
   "sources": {
     "feinaActiva": {
       "state": "ok",
-      "updatedAt": "2026-12-08T05:16:52.015Z",
-      "count": 179,
-      "reviewed": 677,
+      "updatedAt": "2026-12-09T01:58:47.214Z",
+      "count": 176,
+      "reviewed": 651,
       "url": "https://feinaactiva.gencat.cat/search/offers/list?jobCategory=08"
     },
     "sepe": {
       "state": "error",
-      "attemptedAt": "2026-12-08T05:16:52.015Z",
+      "attemptedAt": "2026-12-09T01:58:47.214Z",
       "message": "fetch failed"
     }
   },
@@ -2125,42 +2125,6 @@
       "snippet": "Busquem monitors/monitores de Taller d’Art per dinamitzar activitats artístiques i creatives amb infants en una escola de Badalona. Taller d’Art Infantil – P4 i P5-->Dilluns de 16.30 a 17.30 h Taller d’Art Primària – 1r a 6è-->Dijous de 16.30 a 18.00 h.",
       "created": "1789023061520",
       "expires": "2026-12-09T06:51:01.519Z",
-      "automatic": true
-    },
-    {
-      "id": "fa_FA92324433",
-      "title": "MONITORS/MONITORES DE LLEURE - LLAR D'INFANTS - CERVERA",
-      "school": "Associació Educativa Tropezando con Suerte",
-      "city": "LLEIDA - SEGARRA - 25200 CERVERA",
-      "source": "Feina Activa",
-      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92324433",
-      "snippet": "Es necessiten Monitors/monitores per a servei de menjador i migdiada - Horari: DL a DV de 12 a 15h - A Cervera (Lleida) Inici: 16/09 fins al 18/06 Contracte fix discontinu amb subrogació anual en cada període del curs escolar",
-      "created": "1788950487844",
-      "expires": "2026-12-08T10:41:27.843Z",
-      "automatic": true
-    },
-    {
-      "id": "fa_FA92324419",
-      "title": "MONITOR/MONITORA DE NATACIÓ EXTRAESCOLAR - BARCELONA (SARRIÀ)",
-      "school": "TEDI Gestión de Espacios Deportivos S.L.",
-      "city": "BARCELONA - BARCELONÈS - 08017 BARCELONA",
-      "source": "Feina Activa",
-      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92324419",
-      "snippet": "Es necessita un/a monitor/monitora de natació extraescolar de tarda (17:30 a 19:30h), per alumnes de infantil i primària.",
-      "created": "1788948056964",
-      "expires": "2026-12-08T10:00:56.963Z",
-      "automatic": true
-    },
-    {
-      "id": "fa_FA92324398",
-      "title": "MONITOR/MONITORA ACTIVITATS EXTRAESCOLARS - SANT JULIÀ DE VILATORTA",
-      "school": "MECA CENTRE S.L.",
-      "city": "BARCELONA - OSONA - 08504 SANT JULIÀ DE VILATORTA",
-      "source": "Feina Activa",
-      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92324398",
-      "snippet": "Cerquem un/a monitor/monitora. Candidat/a per impartir activitats extraescolars de mecanografia i/o robòtica educativa per a nens i nenes de primària. De tracte afable amb dots per la docència i amb responsabilitat pel treball amb nens i nenes.",
-      "created": "1788941269921",
-      "expires": "2026-12-08T08:07:49.920Z",
       "automatic": true
     }
   ]
