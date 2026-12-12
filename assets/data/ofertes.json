@@ -1,20 +1,92 @@
 {
-  "checkedAt": "2026-12-11T08:08:50.825Z",
+  "checkedAt": "2026-12-12T08:20:03.230Z",
   "sources": {
     "feinaActiva": {
       "state": "ok",
-      "updatedAt": "2026-12-11T08:08:50.825Z",
-      "count": 166,
-      "reviewed": 645,
+      "updatedAt": "2026-12-12T08:20:03.230Z",
+      "count": 168,
+      "reviewed": 659,
       "url": "https://feinaactiva.gencat.cat/search/offers/list?jobCategory=08"
     },
     "sepe": {
       "state": "error",
-      "attemptedAt": "2026-12-11T08:08:50.825Z",
+      "attemptedAt": "2026-12-12T08:20:03.230Z",
       "message": "fetch failed"
     }
   },
   "jobs": [
+    {
+      "id": "fa_FA92330567",
+      "title": "EDUCADOR/A SOCIAL",
+      "school": "Associació l'Esquitx",
+      "city": "BARCELONA - BARCELONÈS - 08003 BARCELONA",
+      "source": "Feina Activa",
+      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330567",
+      "snippet": "L'Associació l'Esquitx som una entitat sense ànim de lucre, declarada d'utilitat pública l'any 2014, que des del 1985 treballem al barri del Casc Antic de Barcelona acompanyant infants i famílies. El nostre objectiu és promoure el desenvolupament integral dels infants, oferint un espai educatiu, de confiança i de creix",
+      "created": "1796996033991",
+      "expires": "2027-03-11T13:33:53.991Z",
+      "automatic": true
+    },
+    {
+      "id": "fa_FA92330570",
+      "title": "MONITOR/MONITORA REFORÇ ESCOLAR TARDES-VILADECANS",
+      "school": "FABRA FORMACIÓ S.L.",
+      "city": "BARCELONA - BAIX LLOBREGAT - 08840 VILADECANS",
+      "source": "Feina Activa",
+      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330570",
+      "snippet": "Busquem un/a monitor/monitora per a realitzar reforç escolar a alumnat d'Educació Primària a un centre educatiu de la població de Viladecans.",
+      "created": "1796994586423",
+      "expires": "2027-03-11T13:09:46.423Z",
+      "automatic": true
+    },
+    {
+      "id": "fa_FA92330535",
+      "title": "VETLLADORS/ES (MONITORS/MONITORES DE SUPORT)",
+      "school": "Associació Educativa Tropezando con Suerte",
+      "city": "BARCELONA - BARCELONÈS - 08042 BARCELONA",
+      "source": "Feina Activa",
+      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330535",
+      "snippet": "Busquem vetlladors/es de lleure per a un casal de Nadal al Districte de Nou Barris (Barcelona), per donar suport individualitzat i afavorir la inclusió d'infants amb necessitats educatives especials, discapacitat o en situació de vulnerabilitat.",
+      "created": "1796990562018",
+      "expires": "2027-03-11T12:02:42.018Z",
+      "automatic": true
+    },
+    {
+      "id": "fa_FA92330530",
+      "title": "MONITORS/MONITORES DE LLEURE (REFERENT DE GRUP)",
+      "school": "Associació Educativa Tropezando con Suerte",
+      "city": "BARCELONA - BARCELONÈS - 08042 BARCELONA",
+      "source": "Feina Activa",
+      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330530",
+      "snippet": "Busquem dos/dues monitors/monitores referents de grup per a un casal de Nadal al Districte de Nou Barris (Barcelona), adreçat a infants, de 3 a 12 anys, en situació de vulnerabilitat.",
+      "created": "1796988796462",
+      "expires": "2027-03-11T11:33:16.462Z",
+      "automatic": true
+    },
+    {
+      "id": "fa_09202634588",
+      "title": "MONITORS/ES DE LLEURE",
+      "school": "Oficina de Treball del SOC",
+      "city": "BARCELONA - MARESME - 08320 MASNOU, EL",
+      "source": "Feina Activa",
+      "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202634588",
+      "snippet": "Es necessiten 2 monitors/es de lleure per dinamitzar l’activitat del Tió Gegant del Masnou el 19 de desembre, de 11 a 14 h. Les funcions principals seran l’animació i l’acompanyament dels infants, garantint el bon desenvolupament de l’activitat. Es requereix titulació de monitor/a de lleure, domini oral del català i ce",
+      "created": "1796987695003",
+      "expires": "2027-03-11T11:14:55.003Z",
+      "automatic": true
+    },
+    {
+      "id": "fa_FA92330500",
+      "title": "MONITOR/MONITORA REFORÇ ESCOLAR TARDES-GAVÀ (BAIX LLOBREGAT)",
+      "school": "FABRA FORMACIÓ S.L.",
+      "city": "BARCELONA - BAIX LLOBREGAT - 08850 GAVÀ",
+      "source": "Feina Activa",
+      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330500",
+      "snippet": "Busquem un/a monitor/monitora per a realitzar reforç escolar a alumnat d'Educació Primària a un centre educatiu de la població de Gavà (Baix Llobregat). Horari: 16:30-19:00h de dilluns a dijous",
+      "created": "1796978165188",
+      "expires": "2027-03-11T08:36:05.188Z",
+      "automatic": true
+    },
     {
       "id": "fa_FA92330433",
       "title": "MONITORS/MONITORES DE LLEURE",
@@ -97,18 +169,6 @@
       "snippet": "Busquem un/a professor/professora d’anglès per impartir activitats extraescolars en una escola de Malgrat de Mar, adreçades a alumnes d’educació infantil i primària. Les activitats es desenvoluparan mitjançant una metodologia lúdica, dinàmica i participativa, adaptada a l’edat i al nivell dels alumnes.",
       "created": "1796391447634",
       "expires": "2027-03-04T13:37:27.634Z",
-      "automatic": true
-    },
-    {
-      "id": "fa_FA92330260",
-      "title": "EDUCADOR/A SOCIAL",
-      "school": "Associació l'Esquitx",
-      "city": "BARCELONA - BARCELONÈS - 08003 BARCELONA",
-      "source": "Feina Activa",
-      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330260",
-      "snippet": "L'Associació l'Esquitx som una entitat sense ànim de lucre, declarada d'utilitat pública l'any 2014, que des del 1985 treballem al barri del Casc Antic de Barcelona acompanyant infants i famílies. El nostre objectiu és promoure el desenvolupament integral dels infants, oferint un espai educatiu, de confiança i de creix",
-      "created": "1796390675142",
-      "expires": "2027-03-04T13:24:35.142Z",
       "automatic": true
     },
     {
@@ -448,18 +508,6 @@
       "automatic": true
     },
     {
-      "id": "fa_FA92329331",
-      "title": "INTEGRADOR/A SOCIAL O EDUCADOR/A SOCIAL",
-      "school": "DIVERSPORT SL",
-      "city": "BARCELONA - ALT PENEDÈS - 08731 SANT MARTÍ SARROCA",
-      "source": "Feina Activa",
-      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92329331",
-      "snippet": "A Diversport busquem un/a INTEGRADOR/A SOCIAL per incorporar-se al Servei d’Intervenció Socioeducativa (SIS) de Sant Martí Sarroca. Busquem una persona propera, dinàmica i compromesa, amb ganes d’acompanyar infants i adolescents en el seu desenvolupament personal, educatiu i social. AQUEST PROJECTE POT SER PER A TU ...",
-      "created": "1795181840566",
-      "expires": "2027-02-18T13:37:20.566Z",
-      "automatic": true
-    },
-    {
       "id": "fa_FA92329329",
       "title": "MONITOR/MONITORA PER A ESCOLA BRESSOL DE MOLINS DE REI",
       "school": "COOPERATIVA DOBLE VIA SCCL",
@@ -676,18 +724,6 @@
       "automatic": true
     },
     {
-      "id": "fa_FA92328533",
-      "title": "PERSONAL MONITORATGE DEL LLEURE",
-      "school": "Empresa d'educació",
-      "city": "TARRAGONA - RIBERA D'EBRE - 43791 ASCÓ",
-      "source": "Feina Activa",
-      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92328533",
-      "snippet": "T’agrada treballar amb infants? Tens energia, creativitat i ganes de viure la màgia del Nadal des de dins?. A Diversport busquem MONITORS/MONITORES DE LLEURE per formar part de l’equip del Parc de Nadal d'Asco! Busquem persones dinàmiques, responsables i amb moltes ganes de fer que els més petits gaudeixin d’unes jorna",
-      "created": "1794230356228",
-      "expires": "2027-02-07T13:19:16.224Z",
-      "automatic": true
-    },
-    {
       "id": "fa_FA92328469",
       "title": "MESTRE/A D'EDUCACIÓ INFANTIL I PRIMÀRIA",
       "school": "Col·legi Sant Ferran",
@@ -817,18 +853,6 @@
       "snippet": "Busquem monitors/monitores de menjador escolar per incorporar-se al nostre equip educatiu durant l'espai del migdia. La persona seleccionada s'encarregarà de la supervisió, dinamització i atenció dels infants durant el servei de dinar i el temps d'esbarjo posterior, promovent hàbits saludables i una bona convivència De",
       "created": "1793704845587",
       "expires": "2027-02-01T11:20:45.584Z",
-      "automatic": true
-    },
-    {
-      "id": "fa_FA92328016",
-      "title": "BUSQUEM MONITORS/MONITORES DE LLEURE!",
-      "school": "Empresa d'educació",
-      "city": "BARCELONA - MARESME - 08390 MONTGAT",
-      "source": "Feina Activa",
-      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92328016",
-      "snippet": "T’agrada treballar amb infants? Tens energia, creativitat i ganes de viure la màgia del Nadal des de dins?. A Diversport busquem MONITORS/MONITORES DE LLEURE per formar part de l’equip del Parc de Nadal de Montgat! Busquem persones dinàmiques, responsables i amb moltes ganes de fer que els més petits gaudeixin d’unes j",
-      "created": "1793613911270",
-      "expires": "2027-01-31T10:05:11.266Z",
       "automatic": true
     },
     {
