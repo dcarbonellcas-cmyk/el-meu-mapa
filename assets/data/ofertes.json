@@ -1,16 +1,16 @@
 {
-  "checkedAt": "2026-12-13T06:32:57.025Z",
+  "checkedAt": "2026-12-14T06:36:36.388Z",
   "sources": {
     "feinaActiva": {
       "state": "ok",
-      "updatedAt": "2026-12-13T06:32:57.025Z",
-      "count": 168,
-      "reviewed": 659,
+      "updatedAt": "2026-12-14T06:36:36.388Z",
+      "count": 167,
+      "reviewed": 643,
       "url": "https://feinaactiva.gencat.cat/search/offers/list?jobCategory=08"
     },
     "sepe": {
       "state": "error",
-      "attemptedAt": "2026-12-13T06:32:57.025Z",
+      "attemptedAt": "2026-12-14T06:36:36.388Z",
       "message": "fetch failed"
     }
   },
@@ -2017,18 +2017,6 @@
       "snippet": "Cerquem monitor/a de menjador per centre escolar",
       "created": "1789458439866",
       "expires": "2026-12-14T07:47:19.865Z",
-      "automatic": true
-    },
-    {
-      "id": "fa_FA92324646",
-      "title": "MONITOR/MONITORA ESPAI MIGDIA ESCOLA A LLAVANERES.",
-      "school": "SANED",
-      "city": "BARCELONA - MARESME - 08392 SANT ANDREU DE LLAVANERES",
-      "source": "Feina Activa",
-      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92324646",
-      "snippet": "Es precisa un/a monitor/monitora de menjador escolar pel curs 2026-27. Nivell d'angles alt.",
-      "created": "1789382203212",
-      "expires": "2026-12-13T10:36:43.211Z",
       "automatic": true
     }
   ]
