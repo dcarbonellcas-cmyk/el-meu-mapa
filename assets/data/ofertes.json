@@ -1,20 +1,104 @@
 {
-  "checkedAt": "2026-12-16T07:44:37.498Z",
+  "checkedAt": "2026-12-16T23:09:54.745Z",
   "sources": {
     "feinaActiva": {
       "state": "ok",
-      "updatedAt": "2026-12-16T07:44:37.498Z",
-      "count": 163,
-      "reviewed": 641,
+      "updatedAt": "2026-12-16T23:09:54.745Z",
+      "count": 165,
+      "reviewed": 644,
       "url": "https://feinaactiva.gencat.cat/search/offers/list?jobCategory=08"
     },
     "sepe": {
       "state": "error",
-      "attemptedAt": "2026-12-16T07:44:37.498Z",
+      "attemptedAt": "2026-12-16T23:09:54.745Z",
       "message": "fetch failed"
     }
   },
   "jobs": [
+    {
+      "id": "fa_FA92330809",
+      "title": "MONITORS/MONITORES DE CIRC",
+      "school": "Centre de formació",
+      "city": "BARCELONA - BARCELONÈS - 08041 BARCELONA",
+      "source": "Feina Activa",
+      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330809",
+      "snippet": "Busquem monitors/monitores de circ per extraescolars per incorporar-se al nostre equip educatiu. La persona seleccionada s'encarregarà de la supervisió, dinamització i atenció dels infants . Dimarts de de 16:30h a 17:45h Escola del Mar Imprescindible català ben parlat i escrit.",
+      "created": "1797425177915",
+      "expires": "2027-03-16T12:46:17.915Z",
+      "automatic": true
+    },
+    {
+      "id": "fa_FA92330810",
+      "title": "MONITORS /MONITORES DE CUINA",
+      "school": "Centre de formació",
+      "city": "BARCELONA - BARCELONÈS - 08041 BARCELONA",
+      "source": "Feina Activa",
+      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330810",
+      "snippet": "Busquem monitors/monitores d'extraescolars per incorporar-se al nostre equip educatiu. La persona seleccionada s'encarregarà de la supervisió, dinamització.",
+      "created": "1797421650709",
+      "expires": "2027-03-16T11:47:30.709Z",
+      "automatic": true
+    },
+    {
+      "id": "fa_FA92330779",
+      "title": "MONITORS/MONITORES DE MENJADOR PER SUPLÈNCIES PUNTUALS(GAVA)",
+      "school": "TENO CATERING",
+      "city": "BARCELONA - BAIX LLOBREGAT - 08850 GAVÀ",
+      "source": "Feina Activa",
+      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330779",
+      "snippet": "Es precisa incorporar a monitors/monitores de menjador escolar per cobrir baixes de curta i llarga durada i suplències de dies puntuals en centres ubicats en la zona de Gavà. Cerquem perfils polivalents que puguin estar a qualsevol curs d' infantil i primària. Jornada parcial de 12.30 a 15 h. de dilluns a divendres seg",
+      "created": "1797421084446",
+      "expires": "2027-03-16T11:38:04.446Z",
+      "automatic": true
+    },
+    {
+      "id": "fa_FA92330788",
+      "title": "EDUCADOR/A/I SOCIAL SIS VILAFRANCA DEL PENEDÈS",
+      "school": "ACTUA SCCL",
+      "city": "BARCELONA - ALT PENEDÈS - 08720 VILAFRANCA DEL PENEDÈS",
+      "source": "Feina Activa",
+      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330788",
+      "snippet": "Es busca cobrir una vacant de Educador/a/i Social al SIS de Vilafranca del Penedès, per cobrir una baixa de maternitat. En aquest SIS s'atenen a infants i adolescents (3 a 16 anys) juntament amb les seves famílies.",
+      "created": "1797420645088",
+      "expires": "2027-03-16T11:30:45.088Z",
+      "automatic": true
+    },
+    {
+      "id": "fa_FA92330795",
+      "title": "MONITORS /MONITORES DE MENJADOR",
+      "school": "Centre de formació",
+      "city": "BARCELONA - BARCELONÈS - 08041 BARCELONA",
+      "source": "Feina Activa",
+      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330795",
+      "snippet": "Busquem monitors/monitores de menjador escolarmigdia . La persona seleccionada s'encarregarà de la supervisió, dinamització i atenció dels infants durant el servei de dinar i el temps d'esbarjo posterior, promovent hàbits saludables i una bona convivència. A més a més, de poder realitzar activitats de lleure a la tarda",
+      "created": "1797420229670",
+      "expires": "2027-03-16T11:23:49.670Z",
+      "automatic": true
+    },
+    {
+      "id": "fa_FA92330811",
+      "title": "PSICOPEDAGOG/A ESCOLES BRESSOL -JORNADA PARCIAL-",
+      "school": "",
+      "city": "BARCELONA - VALLÈS OCCIDENTAL - 08110 MONTCADA I REIXAC",
+      "source": "Feina Activa",
+      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330811",
+      "snippet": "Hola! T’apassiona la primera infància i vols acompanyar equips educatius per transformar el dia a dia a les aules de 0 a 3 anys? A Eulen Serveis Sociosanitaris (Grup EULEN) cerquem un/a Psicopedagog/a amb ganes de deixar empremta i aportar una mirada respectuosa i propera. La posició implica donar suport a 4-5 escoles ",
+      "created": "1797419043540",
+      "expires": "2027-03-16T11:04:03.540Z",
+      "automatic": true
+    },
+    {
+      "id": "fa_FA92330777",
+      "title": "COORDINADOR/A SERVEIS D'INTERVENCIÓ SOCIOEDUCATIVA AL VALLÈS OCCIDENTAL",
+      "school": "FUNDACIO PERE TARRES",
+      "city": "BARCELONA - VALLÈS OCCIDENTAL - 08231 ULLASTRELL",
+      "source": "Feina Activa",
+      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330777",
+      "snippet": "T'apassiona l'educació social i vols contribuir al benestar d'infants i famílies en situació de vulnerabilitat? T'agradaria formar part d'un projecte socioeducatiu amb impacte real en el territori? A la Fundació Pere Tarrés busquem un/a coordinador/a per incorporar-se als Serveis d'Intervenció Socioeducativa (SIS) de S",
+      "created": "1797414401874",
+      "expires": "2027-03-16T09:46:41.874Z",
+      "automatic": true
+    },
     {
       "id": "fa_FA92330716",
       "title": "TALLERISTES PER A ACTIVITATS INFANTILS I FAMILIARS – RIPOLLET(H/D)",
@@ -772,18 +856,6 @@
       "automatic": true
     },
     {
-      "id": "fa_FA92328832",
-      "title": "MONITORES/AS DE LLEURE – TALLERS DE NADAL A LA RIBERA D’EBRE",
-      "school": "Mentes Dinamicas S.L.",
-      "city": "TARRAGONA - RIBERA D'EBRE - 43740 MÓRA D'EBRE",
-      "source": "Feina Activa",
-      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92328832",
-      "snippet": "Des d'eSTEAM Education cerquem monitors i monitores de lleure per participar en el desenvolupament de tallers educatius i lúdics adreçats a infants de 3 a 12 anys, en el marc d'un projecte de Nadal que es durà a terme en diferents municipis de la comarca de la Ribera d'Ebre. Busquem persones dinàmiques, creatives, resp",
-      "created": "1794554876063",
-      "expires": "2027-02-11T07:27:56.060Z",
-      "automatic": true
-    },
-    {
       "id": "fa_FA92328798",
       "title": "MONITORS/MONITORES DE MENJADOR - BADALONA",
       "school": "ARAMARK",
@@ -817,18 +889,6 @@
       "snippet": "MONITORS/ES TRANSPORT ESCOLAR. DIFERENTS RUTES PEL MARESME",
       "created": "1794397259713",
       "expires": "2027-02-09T11:40:59.710Z",
-      "automatic": true
-    },
-    {
-      "id": "fa_FA92328700",
-      "title": "MONITOR/A DE NATACIÓ DISSABTES AL MATÍ",
-      "school": "ESCOLA DE NATACIÓ",
-      "city": "BARCELONA - VALLÈS OCCIDENTAL - 08221 TERRASSA",
-      "source": "Feina Activa",
-      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92328700",
-      "snippet": "Busquem Monitor/a d'Activitats Aquàtiques (amb titulació de socorrista) per incorporar-se al nostre equip durant tot el curs (fins al juny). Jornada: els dissabtes de 10:00 h a 13:30 h, per impartir classes de nadons (de 10:00 h a 12:00 h) i de natació infantil i primària fins a 3r (de 12:00 h a 13:00 h).",
-      "created": "1794394278747",
-      "expires": "2027-02-09T10:51:18.743Z",
       "automatic": true
     },
     {
@@ -1876,18 +1936,6 @@
       "automatic": true
     },
     {
-      "id": "fa_FA92325193",
-      "title": "MONITORS/MONITORES DE MENJADOR PER SUPLÈNCIES PUNTUALS(GAVA)",
-      "school": "TENO CATERING",
-      "city": "BARCELONA - BAIX LLOBREGAT - 08850 GAVÀ",
-      "source": "Feina Activa",
-      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92325193",
-      "snippet": "Es precisa incorporar a monitors/monitores de menjador escolar per cobrir baixes de curta i llarga durada i suplències de dies puntuals en centres ubicats en la zona de Gavà. Cerquem perfils polivalents que puguin estar a qualsevol curs d' infantil i primària.",
-      "created": "1789985976918",
-      "expires": "2026-12-20T10:19:36.917Z",
-      "automatic": true
-    },
-    {
       "id": "fa_FA92325166",
       "title": "MONITOR/MONITORA ACOLLIDA MATINAL BCN",
       "school": "TENO CATERING",
@@ -1945,30 +1993,6 @@
       "snippet": "Activa, empresa líder en serveis educatius a centres escolars, cerca un/a monitor/monitora de Psicomotricitat d'infantil i primer cicle de primària per incorporar-se al nostre equip durant el curs escolar 26-27 en un centre educatiu a Sant Just Desvern. Busquem persones dinàmiques, responsables i amb vocació educativa ",
       "created": "1789725651702",
       "expires": "2026-12-17T10:00:51.701Z",
-      "automatic": true
-    },
-    {
-      "id": "fa_09202627428",
-      "title": "EDUCADOR/A SOCIAL",
-      "school": "Oficina de Treball del SOC",
-      "city": "BARCELONA - VALLÈS ORIENTAL - 08420 CANOVELLES",
-      "source": "Feina Activa",
-      "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202627428",
-      "snippet": "Es cerca un/a Educador/a social per substitució de caps de setmana i un dia intersetmanal per un centre ubicat a Canovelles. Es requereix: Experiencia 1 any. Es valorable l'experiència amb infància i adolescència, ja sigui en entorn de CRAE, SIS, extraescolars, etc. Competències: Es valorarà tenir formació en la teoria",
-      "created": "1789644928773",
-      "expires": "2026-12-16T11:35:28.773Z",
-      "automatic": true
-    },
-    {
-      "id": "fa_FA92324970",
-      "title": "MONITOR/MONITORA DE LLEURE EDUCATIU",
-      "school": "Empresa del sector educatiu",
-      "city": "BARCELONA - BAIX LLOBREGAT - 08970 SANT JOAN DESPÍ",
-      "source": "Feina Activa",
-      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92324970",
-      "snippet": "Es convoca plaça de monitor/monitora de lleure per a desenvolupar tasques de caire educatiu per l’atenció educativa en el temps de lleure d’infants d’entre 3 i 12 anys",
-      "created": "1789637992381",
-      "expires": "2026-12-16T09:39:52.380Z",
       "automatic": true
     }
   ]
