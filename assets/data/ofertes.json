@@ -1,16 +1,16 @@
 {
-  "checkedAt": "2026-12-15T12:54:03.050Z",
+  "checkedAt": "2026-12-16T07:44:37.498Z",
   "sources": {
     "feinaActiva": {
       "state": "ok",
-      "updatedAt": "2026-12-15T12:54:03.050Z",
-      "count": 166,
-      "reviewed": 653,
+      "updatedAt": "2026-12-16T07:44:37.498Z",
+      "count": 163,
+      "reviewed": 641,
       "url": "https://feinaactiva.gencat.cat/search/offers/list?jobCategory=08"
     },
     "sepe": {
       "state": "error",
-      "attemptedAt": "2026-12-15T12:54:03.050Z",
+      "attemptedAt": "2026-12-16T07:44:37.498Z",
       "message": "fetch failed"
     }
   },
@@ -1969,42 +1969,6 @@
       "snippet": "Es convoca plaça de monitor/monitora de lleure per a desenvolupar tasques de caire educatiu per l’atenció educativa en el temps de lleure d’infants d’entre 3 i 12 anys",
       "created": "1789637992381",
       "expires": "2026-12-16T09:39:52.380Z",
-      "automatic": true
-    },
-    {
-      "id": "fa_FA92324956",
-      "title": "MONITORS/MONITORES DE MENJADOR (ST.CELONI)",
-      "school": "Com a casa menjadors escolars S.L",
-      "city": "BARCELONA - VALLÈS ORIENTAL - 08476 SANT CELONI",
-      "source": "Feina Activa",
-      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92324956",
-      "snippet": "Es necessiten monitors/monitores de menjador i dinamització de projectes.",
-      "created": "1789630831531",
-      "expires": "2026-12-16T07:40:31.530Z",
-      "automatic": true
-    },
-    {
-      "id": "fa_FA92324936",
-      "title": "COORDINADOR/A PROJECTE SUPORT EDUCATIU DE SECUNDÀRIA",
-      "school": "Nascor Formación SLU",
-      "city": "BARCELONA - BAIX LLOBREGAT - 08860 CASTELLDEFELS",
-      "source": "Feina Activa",
-      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92324936",
-      "snippet": "Des de Nascor Formació, empresa referent a nivell nacional en consultoria de formació i recursos humans, cerquem un/a Coordinador/a per assessorar, acompanyar i donar suport a l'equip de monitor/es i talleristes del projecte de Suport Educatiu Èxit Castelldefels. El programa Èxit Castelldefels té com a objectiu afavori",
-      "created": "1789629023630",
-      "expires": "2026-12-16T07:10:23.629Z",
-      "automatic": true
-    },
-    {
-      "id": "fa_FA92324909",
-      "title": "MONITOR/MONITORA DE TRANSPORT ESCOLAR A BARCELONA",
-      "school": "Nascor Formación SLU",
-      "city": "BARCELONA - BARCELONÈS - 08011 BARCELONA",
-      "source": "Feina Activa",
-      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92324909",
-      "snippet": "Des de Nascor Formació cerquem incorporar un/a monitor/monitora de transport escolar per acompanyar i supervisar l'alumnat durant els trajectes d'anada i tornada del centre educatiu. Busquem una persona responsable, atenta i amb habilitats per treballar amb infants i joves, que contribueixi a garantir un trajecte segur",
-      "created": "1789626433799",
-      "expires": "2026-12-16T06:27:13.798Z",
       "automatic": true
     }
   ]
