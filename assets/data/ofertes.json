@@ -1,20 +1,152 @@
 {
-  "checkedAt": "2026-12-16T23:09:54.745Z",
+  "checkedAt": "2026-12-17T20:40:52.091Z",
   "sources": {
     "feinaActiva": {
       "state": "ok",
-      "updatedAt": "2026-12-16T23:09:54.745Z",
-      "count": 165,
-      "reviewed": 644,
+      "updatedAt": "2026-12-17T20:40:52.091Z",
+      "count": 172,
+      "reviewed": 666,
       "url": "https://feinaactiva.gencat.cat/search/offers/list?jobCategory=08"
     },
     "sepe": {
       "state": "error",
-      "attemptedAt": "2026-12-16T23:09:54.745Z",
+      "attemptedAt": "2026-12-17T20:40:52.091Z",
       "message": "fetch failed"
     }
   },
   "jobs": [
+    {
+      "id": "fa_FA92330927",
+      "title": "BUSQUEM MONITORS/ES DE LLEURE!",
+      "school": "DIVERSPORT SL",
+      "city": "BARCELONA - BAIX LLOBREGAT - 08635 SANT ESTEVE SESROVIRES",
+      "source": "Feina Activa",
+      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330927",
+      "snippet": "Busquem monitors/es de lleure. Persones dinàmiques, responsables, creatives i amb moltes ganes de fer que els infants gaudeixin d’unes jornades plenes de jocs, activitats, rialles i diversió!",
+      "created": "1797523273755",
+      "expires": "2027-03-17T16:01:13.755Z",
+      "automatic": true
+    },
+    {
+      "id": "fa_FA92330935",
+      "title": "TÈCNIC/A EN EDUCACIÓ INFANTIL (TEI) A LA POBLA DE MAFUMET",
+      "school": "CAVALL DE CARTRÓ S.L",
+      "city": "TARRAGONA - TARRAGONÈS - 43140 POBLA DE MAFUMET, LA",
+      "source": "Feina Activa",
+      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330935",
+      "snippet": "Des de Cavall de Cartró estem en recerca d'un/a Tècnic/a en Educació Infantil (TEI) per donar suport a l'hora del menjador i a l'aula, a la EBM L'Esquirol de La Pobla de Mafumet.",
+      "created": "1797522976488",
+      "expires": "2027-03-17T15:56:16.488Z",
+      "automatic": true
+    },
+    {
+      "id": "fa_FA92330908",
+      "title": "MONITORS/MONITORES DE CORRETORNS",
+      "school": "ASSOCIACIO DIVERJOC FONT D'EN FARGAS",
+      "city": "BARCELONA - BARCELONÈS - 08041 BARCELONA",
+      "source": "Feina Activa",
+      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330908",
+      "snippet": "Diverjoc busca monitors/monitores de corretorns per cobrir suplències en el servei de menjador escolar.",
+      "created": "1797514679578",
+      "expires": "2027-03-17T13:37:59.578Z",
+      "automatic": true
+    },
+    {
+      "id": "fa_09202634984",
+      "title": "MONITOR/A DE LLEURE EN MENJADOR ESCOLAR",
+      "school": "Oficina de Treball del SOC",
+      "city": "BARCELONA - BARCELONÈS - 08001 BARCELONA",
+      "source": "Feina Activa",
+      "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202634984",
+      "snippet": "Contracte temporal de 6 mesos. Sou de 560 € bruts mensuals. Horari de 12.30 a 15.00 amb els descansos reglamentaris . Lloc de treball: Barcelona. Títol de monitor/a de lleure. Experiència mínima d'1 any de monitor/a amb infants de 3 a 12 anys. Nivell C de català i disponibilitat immediata i horària.",
+      "created": "1797506249110",
+      "expires": "2027-03-17T11:17:29.110Z",
+      "automatic": true
+    },
+    {
+      "id": "fa_FA92330886",
+      "title": "EDUCADOR/A SOCIAL LLAGOSTA -17 HR/SETMANA-",
+      "school": "",
+      "city": "BARCELONA - VALLÈS ORIENTAL - 08120 LLAGOSTA, LA",
+      "source": "Feina Activa",
+      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330886",
+      "snippet": "Hola! A EULEN Serveis Sociosanitaris busquem un/a Educador/a Social per incorporar-se al Servei d'Intervenció Socioeducativa (SIS) del municipi de La Llagosta. Si tens vocació pel treball socioeducatiu amb la infància i les famílies i vols formar part d'un equip compromès amb la inclusió i el suport comunitari, aquesta",
+      "created": "1797505104549",
+      "expires": "2027-03-17T10:58:24.549Z",
+      "automatic": true
+    },
+    {
+      "id": "fa_FA92330859",
+      "title": "TÈCNIC/A MIG EDUCATIU/IVA PEL CENTRE OBERT INFANTIL EL RACÓ AL BARRI DE LA MINA (SANT ADRIÀ DE BESÒS)",
+      "school": "Casal dels Infants",
+      "city": "BARCELONA - BARCELONÈS - 08015 BARCELONA",
+      "source": "Feina Activa",
+      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330859",
+      "snippet": "Busquem un/a tècnic/a mig per afavorir la inclusió, l’autonomia i el desenvolupament personal i social d’infants i famílies en situació de vulnerabilitat, mitjançant l’acompanyament i la intervenció socioeducativa individual i grupal. El Casal dels Infants acompanya i dona suport a més de 7.000 persones en situació de ",
+      "created": "1797497477939",
+      "expires": "2027-03-17T08:51:17.939Z",
+      "automatic": true
+    },
+    {
+      "id": "fa_FA92330858",
+      "title": "EDUCADOR/A PEL CENTRE OBERT - EL RACÓ AL BARRI DE LA MINA (SANT ADRIÀ DE BESÒS)",
+      "school": "Casal dels Infants",
+      "city": "BARCELONA - BARCELONÈS - 08015 BARCELONA",
+      "source": "Feina Activa",
+      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330858",
+      "snippet": "Busquem incorporar un/a educador/a compromesa amb l’educació i l’acompanyament socioeducatiu d’infants i famílies en situació de vulnerabilitat social. La persona s’encarregarà de planificar, desenvolupar i avaluar accions socioeducatives, amb un treball coordinat amb l’equip educatiu i la xarxa de serveis del territor",
+      "created": "1797497360364",
+      "expires": "2027-03-17T08:49:20.364Z",
+      "automatic": true
+    },
+    {
+      "id": "fa_FA92330857",
+      "title": "SUBSTITUCIÓ EDUCADOR/A PER LA LÍNIA 0-6 DE LA XARXA MÉS INFÀNCIA DEL BARRI BESÒS I EL MARESME (BARCELONA)",
+      "school": "Casal dels Infants",
+      "city": "BARCELONA - BARCELONÈS - 08911 BADALONA",
+      "source": "Feina Activa",
+      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330857",
+      "snippet": "Busquem un/a educador/a per cobrir una baixa mèdica, que pugui afavorir la inclusió, l’autonomia i el desenvolupament personal i social d’infants i famílies en situació de vulnerabilitat, mitjançant l’acompanyament i la intervenció socioeducativa individual i grupal. El Casal dels Infants acompanya i dona suport a més ",
+      "created": "1797497223445",
+      "expires": "2027-03-17T08:47:03.445Z",
+      "automatic": true
+    },
+    {
+      "id": "fa_FA92330834",
+      "title": "COORDINADOR/A CENTRE OBERT (SIS)",
+      "school": "Associació l'Esquitx",
+      "city": "BARCELONA - BARCELONÈS - 08003 BARCELONA",
+      "source": "Feina Activa",
+      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330834",
+      "snippet": "L’Associació l’Esquitx és una entitat sense ànim de lucre, ubicada al Casc Antic de Barcelona i declarada d’utilitat pública l’any 2014. L’entitat des del 1985 realitza una tasca d’educació i acompanyament dels infants del barri i les seves famílies, promovent el seu desenvolupament harmònic. L’entitat necessita incorp",
+      "created": "1797491806916",
+      "expires": "2027-03-17T07:16:46.916Z",
+      "automatic": true
+    },
+    {
+      "id": "fa_09202635080",
+      "title": "TÈCNIC/A D'EDUCACIÓ INFANTIL - 35080",
+      "school": "Oficina de Treball del SOC",
+      "city": "LLEIDA - NOGUERA - 25680 VALLFOGONA DE BALAGUER",
+      "source": "Feina Activa",
+      "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202635080",
+      "snippet": "Es requereix un/a monitor/a de llar d'infants per cobrir una baixa laboral. Formació en cicle superior d'infantil/tècnic d'infantil. Horari de 09:00 a 17:00 h. Incorporació immediata.",
+      "created": "1797491772768",
+      "expires": "2027-03-17T07:16:12.768Z",
+      "automatic": true
+    },
+    {
+      "id": "fa_09202634961",
+      "title": "MONITOR/-A EN MENJADOR ESCOLAR",
+      "school": "Oficina de Treball del SOC",
+      "city": "BARCELONA - BAIX LLOBREGAT - 08750 MOLINS DE REI",
+      "source": "Feina Activa",
+      "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202634961",
+      "snippet": "Cooperativa dedicada als serveis d'atenció a les persones en l'àmbit socioeducatiu necessita un/a monitor/a a Molins de Rei per supervisar i proporcionar atenció als nens i nenes ( 3 a 12 anys) durant l'hora del menjador dels centres educatius. Imprescindible: 1 any d'experiència, Català i castellà parlat i escrit i el",
+      "created": "1797491446831",
+      "expires": "2027-03-17T07:10:46.831Z",
+      "automatic": true
+    },
     {
       "id": "fa_FA92330809",
       "title": "MONITORS/MONITORES DE CIRC",
@@ -904,18 +1036,6 @@
       "automatic": true
     },
     {
-      "id": "fa_FA92328469",
-      "title": "MESTRE/A D'EDUCACIÓ INFANTIL I PRIMÀRIA",
-      "school": "Col·legi Sant Ferran",
-      "city": "BARCELONA - BARCELONÈS - 08042 BARCELONA",
-      "source": "Feina Activa",
-      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92328469",
-      "snippet": "Busquem un mestre/a amb la doble titulació de mestre/a d'Infantil i Primària per una jornada completa de 30 i indefinida lligada a un contracte de jubliació parcial. IMPORTANT!! HA DE SER MESTRE I/O GRADUAT EN EDUCACIÓ PRIMÀRIA I INFANTIL. No poden ser d'altres titulacions relacionades amb educació.",
-      "created": "1794206232630",
-      "expires": "2027-02-07T06:37:12.626Z",
-      "automatic": true
-    },
-    {
       "id": "fa_FA92328385",
       "title": "MONITOR/MONITORA MENJADOR CASTELLBISBAL",
       "school": "COOPERATIVA DOBLE VIA SCCL",
@@ -1528,18 +1648,6 @@
       "automatic": true
     },
     {
-      "id": "fa_FA92326688",
-      "title": "MONITOR/MONITORA DE PATINATGE",
-      "school": "Klousner",
-      "city": "BARCELONA - BARCELONÈS - 08930 SANT ADRIÀ DE BESÒS",
-      "source": "Feina Activa",
-      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92326688",
-      "snippet": "Busquem un/a monitor/monitora de patinatge per a un centre educatiu a Sant Adrià de Besòs! T’agrada el patinatge i gaudeixes ensenyant i acompanyant infants en el seu aprenentatge? Aquesta oportunitat és per a tu!",
-      "created": "1791880379591",
-      "expires": "2027-01-11T08:32:59.590Z",
-      "automatic": true
-    },
-    {
       "id": "fa_FA92326681",
       "title": "MONITOR/MONITORA MENJADOR A BARCELONA",
       "school": "COOPERATIVA DOBLE VIA SCCL",
@@ -1969,30 +2077,6 @@
       "snippet": "Cerquem un/a monitor/monitora. Candidat/a per impartir activitats extraescolars de robòtica educativa per a nens i nenes de primària. De tracte afable amb dots per la docència i amb responsabilitat pel treball amb nens i nenes.",
       "created": "1789972525808",
       "expires": "2026-12-20T06:38:30.531Z",
-      "automatic": true
-    },
-    {
-      "id": "fa_FA92325083",
-      "title": "MONITORS/MONITORES DE MENJADORS ESCOLARS (SUPLÈNCIES) VILAFRANCA",
-      "school": "TENO CATERING",
-      "city": "BARCELONA - ALT PENEDÈS - 08720 VILAFRANCA DEL PENEDÈS",
-      "source": "Feina Activa",
-      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92325083",
-      "snippet": "Precisem incorporar a monitors/monitores per menjadors escolars per cobrir suplències de dies puntuals, dies de permís, baixes de curta i llarga durada aquest curs 26-27 en centres ubicats en la zona del Penedès (Vilafranca, Sant Marçal, La Granada, Pacs del Penedès, Subirats).",
-      "created": "1789726693268",
-      "expires": "2026-12-17T10:18:13.267Z",
-      "automatic": true
-    },
-    {
-      "id": "fa_FA92325078",
-      "title": "MONITOR/MONITORA EXTRAESCOLAR PSICOMOTRICITAT SANT JUST DESVERN",
-      "school": "ACTIVIDADES FORMATIVAS SL",
-      "city": "BARCELONA - BAIX LLOBREGAT - 08960 SANT JUST DESVERN",
-      "source": "Feina Activa",
-      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92325078",
-      "snippet": "Activa, empresa líder en serveis educatius a centres escolars, cerca un/a monitor/monitora de Psicomotricitat d'infantil i primer cicle de primària per incorporar-se al nostre equip durant el curs escolar 26-27 en un centre educatiu a Sant Just Desvern. Busquem persones dinàmiques, responsables i amb vocació educativa ",
-      "created": "1789725651702",
-      "expires": "2026-12-17T10:00:51.701Z",
       "automatic": true
     }
   ]
