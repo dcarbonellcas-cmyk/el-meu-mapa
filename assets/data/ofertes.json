@@ -1,20 +1,236 @@
 {
-  "checkedAt": "2026-12-17T20:40:52.091Z",
+  "checkedAt": "2026-12-18T20:41:09.946Z",
   "sources": {
     "feinaActiva": {
       "state": "ok",
-      "updatedAt": "2026-12-17T20:40:52.091Z",
-      "count": 172,
-      "reviewed": 666,
+      "updatedAt": "2026-12-18T20:41:09.946Z",
+      "count": 179,
+      "reviewed": 670,
       "url": "https://feinaactiva.gencat.cat/search/offers/list?jobCategory=08"
     },
     "sepe": {
       "state": "error",
-      "attemptedAt": "2026-12-17T20:40:52.091Z",
+      "attemptedAt": "2026-12-18T20:41:09.946Z",
       "message": "fetch failed"
     }
   },
   "jobs": [
+    {
+      "id": "fa_FA92331016",
+      "title": "MONITOR/A DEPORTIVO/A PARA EXTRAESCOLAR DE VOLEY FEMENINO",
+      "school": "Associació Educativa Tropezando con Suerte",
+      "city": "BARCELONA - VALLÈS OCCIDENTAL - 08110 MONTCADA I REIXAC",
+      "source": "Feina Activa",
+      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92331016",
+      "snippet": "Buscamos a un/a monitor/a deportivo/a. Persona dinámica que conozca éste deporte, y sus reglas, y pueda impartir una extraescolar",
+      "created": "1797600342148",
+      "expires": "2027-03-18T13:25:42.148Z",
+      "automatic": true
+    },
+    {
+      "id": "fa_FA92331014",
+      "title": "MONITOR/A DEPORTIVO/A PARA EXTRAESCOLAR DE KORFBAL",
+      "school": "Associació Educativa Tropezando con Suerte",
+      "city": "BARCELONA - VALLÈS OCCIDENTAL - 08110 MONTCADA I REIXAC",
+      "source": "Feina Activa",
+      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92331014",
+      "snippet": "Buscamos un/a monitor/a deportivo/a. Persona dinámica para dinamizar la extraescolar de Korfbal",
+      "created": "1797600084419",
+      "expires": "2027-03-18T13:21:24.419Z",
+      "automatic": true
+    },
+    {
+      "id": "fa_FA92331007",
+      "title": "MONITOR/A PARA EXTRAESCOLAR DE COCINA",
+      "school": "Associació Educativa Tropezando con Suerte",
+      "city": "BARCELONA - VALLÈS OCCIDENTAL - 08110 MONTCADA I REIXAC",
+      "source": "Feina Activa",
+      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92331007",
+      "snippet": "Buscamos una persona que pueda hacer-se cargo de una extraescolar de cocina. HORARIO: - lunes y miércoles de 16.30h a 18h - jueves de 16.30h a 18.30h",
+      "created": "1797598728636",
+      "expires": "2027-03-18T12:58:48.636Z",
+      "automatic": true
+    },
+    {
+      "id": "fa_FA92330980",
+      "title": "VETLLADORS/ES ESPAI MIGDIA (HOSPITALET)",
+      "school": "Com a casa menjadors escolars S.L",
+      "city": "BARCELONA - BARCELONÈS - 08903 HOSPITALET DE LLOBREGAT, L'",
+      "source": "Feina Activa",
+      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330980",
+      "snippet": "Es necessiten vetlladors/es per l'espai de migdia",
+      "created": "1797589670426",
+      "expires": "2027-03-18T10:27:50.426Z",
+      "automatic": true
+    },
+    {
+      "id": "fa_FA92330981",
+      "title": "MONITORS/MONITORES DE MENJADOR (EL PRAT DE LLOBREGAT)",
+      "school": "Empresa de càtering",
+      "city": "BARCELONA - BAIX LLOBREGAT - 08820 PRAT DE LLOBREGAT, EL",
+      "source": "Feina Activa",
+      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330981",
+      "snippet": "Se sol·liciten monitors/monitores de menjador i dinamització de projecte.",
+      "created": "1797589582633",
+      "expires": "2027-03-18T10:26:22.633Z",
+      "automatic": true
+    },
+    {
+      "id": "fa_FA92330979",
+      "title": "MONITOR/MONITORA DE MENJADOR (SANTA COLOMA)",
+      "school": "Empresa de càtering",
+      "city": "BARCELONA - BARCELONÈS - 08923 SANTA COLOMA DE GRAMENET",
+      "source": "Feina Activa",
+      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330979",
+      "snippet": "Es necessita Monitor/monitora de menjador i dinamització de projecte",
+      "created": "1797589476216",
+      "expires": "2027-03-18T10:24:36.216Z",
+      "automatic": true
+    },
+    {
+      "id": "fa_FA92330978",
+      "title": "MONITORS/MONITORES DE MENJADOR (BADALONA)",
+      "school": "Com a casa menjadors escolars S.L",
+      "city": "BARCELONA - BARCELONÈS - 08913 BADALONA",
+      "source": "Feina Activa",
+      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330978",
+      "snippet": "Es necessiten Monitors/monitores de menjador i dinamització de projecte",
+      "created": "1797589429165",
+      "expires": "2027-03-18T10:23:49.165Z",
+      "automatic": true
+    },
+    {
+      "id": "fa_FA92330976",
+      "title": "MONITORS/MONITORES DE MENJADOR (BARCELONA)",
+      "school": "Empresa de càtering",
+      "city": "BARCELONA - BARCELONÈS - 08004 BARCELONA",
+      "source": "Feina Activa",
+      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330976",
+      "snippet": "Es necessiten Monitors/monitores de menjador i dinamització de projecte",
+      "created": "1797589382850",
+      "expires": "2027-03-18T10:23:02.850Z",
+      "automatic": true
+    },
+    {
+      "id": "fa_FA92330970",
+      "title": "MONITOR/MONITORA DE MENJADOR (LES FRANQUESES DEL VALLÈS)",
+      "school": "Empresa de càtering",
+      "city": "BARCELONA - VALLÈS ORIENTAL - 08521 FRANQUESES DEL VALLÈS, LES",
+      "source": "Feina Activa",
+      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330970",
+      "snippet": "Es necessita un/a Monitor/monitora de menjador i dinamització de projecte",
+      "created": "1797589346997",
+      "expires": "2027-03-18T10:22:26.997Z",
+      "automatic": true
+    },
+    {
+      "id": "fa_FA92330975",
+      "title": "MONITORS/MONITORES DE MENJADOR (ESPLUGUES)",
+      "school": "Empresa de càtering",
+      "city": "BARCELONA - BAIX LLOBREGAT - 08950 ESPLUGUES DE LLOBREGAT",
+      "source": "Feina Activa",
+      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330975",
+      "snippet": "Es necessiten Monitors/monitores de menjador i dinamització de projecte",
+      "created": "1797589232341",
+      "expires": "2027-03-18T10:20:32.341Z",
+      "automatic": true
+    },
+    {
+      "id": "fa_FA92330974",
+      "title": "MONITOR/MONITORA DE MENJADOR (ST.VICENTS DEL HORTS)",
+      "school": "EMPRESA EDUCACIO",
+      "city": "BARCELONA - BAIX LLOBREGAT - 08620 SANT VICENÇ DELS HORTS",
+      "source": "Feina Activa",
+      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330974",
+      "snippet": "Es necessita un/a Monitor/monitora de menjador i dinamització de projecte",
+      "created": "1797589196224",
+      "expires": "2027-03-18T10:19:56.224Z",
+      "automatic": true
+    },
+    {
+      "id": "fa_FA92330972",
+      "title": "MONITORS/MONITORES DE MENJADOR (CORNELLÀ)",
+      "school": "Empresa de càtering",
+      "city": "BARCELONA - BAIX LLOBREGAT - 08940 CORNELLÀ DE LLOBREGAT",
+      "source": "Feina Activa",
+      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330972",
+      "snippet": "Es necessiten Monitors/monitores de menjador i dinamització de projecte",
+      "created": "1797589112521",
+      "expires": "2027-03-18T10:18:32.521Z",
+      "automatic": true
+    },
+    {
+      "id": "fa_FA92330973",
+      "title": "MONITORS/MONITORES DE MENJADOR (SANT ANDREU DE LA BARCA)",
+      "school": "Com a casa menjadors escolars S.L",
+      "city": "BARCELONA - BAIX LLOBREGAT - 08740 SANT ANDREU DE LA BARCA",
+      "source": "Feina Activa",
+      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330973",
+      "snippet": "Es necessiten monitors/monitores de menjador i dinamització de projectes",
+      "created": "1797589080684",
+      "expires": "2027-03-18T10:18:00.684Z",
+      "automatic": true
+    },
+    {
+      "id": "fa_FA92330966",
+      "title": "VETLLADOR/A ESPAI MIGDIA (SANT ANDREU DE LA BARCA)",
+      "school": "Com a casa menjadors escolars S.L",
+      "city": "BARCELONA - BAIX LLOBREGAT - 08740 SANT ANDREU DE LA BARCA",
+      "source": "Feina Activa",
+      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330966",
+      "snippet": "Es necessita un/a vetllador/a per l'espai de migdia",
+      "created": "1797585709382",
+      "expires": "2027-03-18T09:21:49.382Z",
+      "automatic": true
+    },
+    {
+      "id": "fa_09202635122",
+      "title": "MONITOR/A D'EDUCACIÓ I TEMPS LLIURE",
+      "school": "Oficina de Treball del SOC",
+      "city": "BARCELONA - VALLÈS OCCIDENTAL - 08210 BARBERÀ DEL VALLÈS",
+      "source": "Feina Activa",
+      "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202635122",
+      "snippet": "Empresa de serveis socioeducatius necessita incorporar una persona com a monitor/a de lleure per escola de primària de Barberà del Vallès. Per atenció als infants durant l'horari de menjador al centre educatiu. Imprescindible tenir el títol de monitor/a de lleure infantil i juvenil. Nivell C de català. Experiència míni",
+      "created": "1797579224558",
+      "expires": "2027-03-18T07:33:44.558Z",
+      "automatic": true
+    },
+    {
+      "id": "fa_FA92330943",
+      "title": "DIRECTOR/A EBM HOSPITALET DE LLOBREGAT",
+      "school": "CAVALL DE CARTRÓ S.L",
+      "city": "BARCELONA - BARCELONÈS - 08901 HOSPITALET DE LLOBREGAT, L'",
+      "source": "Feina Activa",
+      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330943",
+      "snippet": "Des de Serveis Educatius Cavall de Cartró estem en recerca d'un/a director/a per fer una suplència a una Escola Bressol Municipal situada a l'Hospitalet de Llobregat.",
+      "created": "1797577307714",
+      "expires": "2027-03-18T07:01:47.714Z",
+      "automatic": true
+    },
+    {
+      "id": "fa_FA92330942",
+      "title": "DIRECTOR/A DE LLEURE PER A CASAL D'ESTIU 2027",
+      "school": "AFA ESCOLA BARRUFET",
+      "city": "BARCELONA - BARCELONÈS - 08028 BARCELONA",
+      "source": "Feina Activa",
+      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330942",
+      "snippet": "Busquem un/a director/a de lleure amb ganes de liderar, coordinar i fer créixer un projecte educatiu durant l'estiu de 2027. Si t'apassiona el món del lleure educatiu, tens capacitat de lideratge i t'agrada treballar amb infants i equips de monitors/es, aquesta oportunitat és per a tu!",
+      "created": "1797577254512",
+      "expires": "2027-03-18T07:00:54.512Z",
+      "automatic": true
+    },
+    {
+      "id": "fa_FA92330939",
+      "title": "MESTRE/A EN EDUCACIÓ INFANTIL (MEI) EBM LA POBLA DE MAFUMET",
+      "school": "CAVALL DE CARTRÓ S.L",
+      "city": "TARRAGONA - TARRAGONÈS - 43140 POBLA DE MAFUMET, LA",
+      "source": "Feina Activa",
+      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330939",
+      "snippet": "Des de Serveis Educatius Cavall de Cartró estem en recerca d'un/a mestre/a en educació infantil per treballar a una Escola Bressol Municipal situada a La Pobla de Mafumet.",
+      "created": "1797576953145",
+      "expires": "2027-03-18T06:55:53.145Z",
+      "automatic": true
+    },
     {
       "id": "fa_FA92330927",
       "title": "BUSQUEM MONITORS/ES DE LLEURE!",
@@ -604,18 +820,6 @@
       "automatic": true
     },
     {
-      "id": "fa_FA92329997",
-      "title": "VETLLADORS/ES ESPAI MIGDIA (SANT ANDREU DE LA BARCA)",
-      "school": "Com a casa menjadors escolars S.L",
-      "city": "BARCELONA - BAIX LLOBREGAT - 08740 SANT ANDREU DE LA BARCA",
-      "source": "Feina Activa",
-      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92329997",
-      "snippet": "Es necessiten vetlladors/es per l'espai de migdia",
-      "created": "1796129536133",
-      "expires": "2027-03-01T12:52:16.133Z",
-      "automatic": true
-    },
-    {
       "id": "fa_FA92329996",
       "title": "MONITOR/MONITORA TRANSPORT ESCOLAR RUTA MALGRAT DE MAR- PALAFOLLS",
       "school": "PONREC",
@@ -709,54 +913,6 @@
       "snippet": "Es precisa un/a monitor/monitora de menjador escolar pel curs 2026-27.",
       "created": "1795593122908",
       "expires": "2027-02-23T07:52:02.908Z",
-      "automatic": true
-    },
-    {
-      "id": "fa_FA92329529",
-      "title": "MONITORS/MONITORES DE MENJADOR (ST.VICENTS DEL HORTS)",
-      "school": "Com a casa menjadors escolars S.L",
-      "city": "BARCELONA - BAIX LLOBREGAT - 08620 SANT VICENÇ DELS HORTS",
-      "source": "Feina Activa",
-      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92329529",
-      "snippet": "Es necessiten Monitors/monitores de menjador i dinamització de projecte",
-      "created": "1795527677775",
-      "expires": "2027-02-22T13:41:17.775Z",
-      "automatic": true
-    },
-    {
-      "id": "fa_FA92329530",
-      "title": "MONITORS/MONITORES DE MENJADOR (SANT ANDREU DE LA BARCA)",
-      "school": "Com a casa menjadors escolars S.L",
-      "city": "BARCELONA - BAIX LLOBREGAT - 08740 SANT ANDREU DE LA BARCA",
-      "source": "Feina Activa",
-      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92329530",
-      "snippet": "Es necessiten monitors/monitores de menjador i dinamització de projectes",
-      "created": "1795527671649",
-      "expires": "2027-02-22T13:41:11.649Z",
-      "automatic": true
-    },
-    {
-      "id": "fa_FA92329543",
-      "title": "MONITORS/MONITORES DE MENJADOR (CORNELLÀ)",
-      "school": "Empresa de càtering",
-      "city": "BARCELONA - BAIX LLOBREGAT - 08940 CORNELLÀ DE LLOBREGAT",
-      "source": "Feina Activa",
-      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92329543",
-      "snippet": "Es necessiten Monitors/monitores de menjador i dinamització de projecte",
-      "created": "1795525447161",
-      "expires": "2027-02-22T13:04:07.161Z",
-      "automatic": true
-    },
-    {
-      "id": "fa_FA92329544",
-      "title": "MONITORS/MONITORES DE MENJADOR (LES FRANQUESES DEL VALLÈS)",
-      "school": "Empresa de càtering",
-      "city": "BARCELONA - VALLÈS ORIENTAL - 08521 FRANQUESES DEL VALLÈS, LES",
-      "source": "Feina Activa",
-      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92329544",
-      "snippet": "Es necessiten Monitors/monitores de menjador i dinamització de projecte",
-      "created": "1795525432705",
-      "expires": "2027-02-22T13:03:52.705Z",
       "automatic": true
     },
     {
@@ -856,42 +1012,6 @@
       "automatic": true
     },
     {
-      "id": "fa_FA92329060",
-      "title": "MONITORS/MONITORES DE MENJADOR (ESPLUGUES)",
-      "school": "Empresa de càtering",
-      "city": "BARCELONA - BAIX LLOBREGAT - 08950 ESPLUGUES DE LLOBREGAT",
-      "source": "Feina Activa",
-      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92329060",
-      "snippet": "Es necessiten Monitors/monitores de menjador i dinamització de projecte",
-      "created": "1794918323790",
-      "expires": "2027-02-15T12:25:23.786Z",
-      "automatic": true
-    },
-    {
-      "id": "fa_FA92329059",
-      "title": "MONITORS/MONITORES DE MENJADOR (BARCELONA)",
-      "school": "Empresa de càtering",
-      "city": "BARCELONA - BARCELONÈS - 08004 BARCELONA",
-      "source": "Feina Activa",
-      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92329059",
-      "snippet": "Es necessiten Monitors/monitores de menjador i dinamització de projecte",
-      "created": "1794918234247",
-      "expires": "2027-02-15T12:23:54.243Z",
-      "automatic": true
-    },
-    {
-      "id": "fa_FA92329042",
-      "title": "MONITORS/MONITORES DE MENJADOR (BADALONA)",
-      "school": "Com a casa menjadors escolars S.L",
-      "city": "BARCELONA - BARCELONÈS - 08913 BADALONA",
-      "source": "Feina Activa",
-      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92329042",
-      "snippet": "Es necessiten Monitors/monitores de menjador i dinamització de projecte",
-      "created": "1794915592918",
-      "expires": "2027-02-15T11:39:52.915Z",
-      "automatic": true
-    },
-    {
       "id": "fa_FA92329041",
       "title": "MONITORS/MONITORES DE MENJADOR EN UN INSTITUT D’EDUCACIÓ ESPECIAL",
       "school": "Associació Socioeducativa Tu Tries",
@@ -901,18 +1021,6 @@
       "snippet": "Es necessiten monitors/monitores de menjador en el temps de migdia en una escola d'educació especial de secundària a Sabadell.",
       "created": "1794915291479",
       "expires": "2027-02-15T11:34:51.476Z",
-      "automatic": true
-    },
-    {
-      "id": "fa_FA92329031",
-      "title": "MONITORS/MONITORES DE MENJADOR (SANTA COLOMA)",
-      "school": "Empresa de càtering",
-      "city": "BARCELONA - BARCELONÈS - 08923 SANTA COLOMA DE GRAMENET",
-      "source": "Feina Activa",
-      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92329031",
-      "snippet": "Es necessiten Monitors/monitores de menjador i dinamització de projecte",
-      "created": "1794912439441",
-      "expires": "2027-02-15T10:47:19.437Z",
       "automatic": true
     },
     {
@@ -961,18 +1069,6 @@
       "snippet": "Busquem directors i directores de lleure per dirigir activitats educatives adreçades a infants i joves. Les persones seleccionades coordinaran l’equip de monitors i monitores, faran el seguiment del programa d’activitats i seran el referent per a les famílies i l’entitat organitzadora.",
       "created": "1794832227536",
       "expires": "2027-02-14T12:30:27.533Z",
-      "automatic": true
-    },
-    {
-      "id": "fa_FA92328963",
-      "title": "MONITOR/MONITORA DE MENJADOR",
-      "school": "Escola Proa",
-      "city": "BARCELONA - BARCELONÈS - 08014 BARCELONA",
-      "source": "Feina Activa",
-      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92328963",
-      "snippet": "Cerquem per una substitució un/a monitor/monitora de menjador per l'espai Migdia del curs 2026-2027. Incorporació immediata 2026. Possibilitat d'incorporació a l'equip de forma fixe.",
-      "created": "1794831224316",
-      "expires": "2027-02-14T12:13:44.312Z",
       "automatic": true
     },
     {
@@ -1285,18 +1381,6 @@
       "snippet": "Es necessiten Monitors/monitores de menjador i dinamització de projecte",
       "created": "1793093392815",
       "expires": "2027-01-25T09:29:52.797Z",
-      "automatic": true
-    },
-    {
-      "id": "fa_FA92327695",
-      "title": "MONITORS/MONITORES DE MENJADOR (EL PRAT DE LLOBREGAT)",
-      "school": "Com a casa menjadors escolars S.L",
-      "city": "BARCELONA - BAIX LLOBREGAT - 08820 PRAT DE LLOBREGAT, EL",
-      "source": "Feina Activa",
-      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92327695",
-      "snippet": "Se sol·liciten monitors/monitores de menjador i dinamització de projecte.",
-      "created": "1793091068415",
-      "expires": "2027-01-25T08:51:08.412Z",
       "automatic": true
     },
     {
