@@ -1,16 +1,16 @@
 {
-  "checkedAt": "2026-12-19T19:55:04.417Z",
+  "checkedAt": "2026-12-20T20:13:11.637Z",
   "sources": {
     "feinaActiva": {
       "state": "ok",
-      "updatedAt": "2026-12-19T19:55:04.417Z",
-      "count": 179,
+      "updatedAt": "2026-12-20T20:13:11.637Z",
+      "count": 174,
       "reviewed": 669,
       "url": "https://feinaactiva.gencat.cat/search/offers/list?jobCategory=08"
     },
     "sepe": {
       "state": "error",
-      "attemptedAt": "2026-12-19T19:55:04.417Z",
+      "attemptedAt": "2026-12-20T20:13:11.637Z",
       "message": "fetch failed"
     }
   },
@@ -2101,66 +2101,6 @@
       "snippet": "Es precisa incorporar a monitors/monitores per menjador escolar per cobrir suplències de dies puntuals, baixes mèdiques i/o permisos en centre ubicat en la zona de Vilanova i la Geltrú. Cerquem perfils polivalents que puguin estar a qualsevol curs d' infantil i primària. Horari de dilluns a divendres de 12,30 a 15 h.",
       "created": "1790059905021",
       "expires": "2026-12-21T06:51:45.020Z",
-      "automatic": true
-    },
-    {
-      "id": "fa_FA92325234",
-      "title": "VETLLADORS/ES EXTRAESCOLARS",
-      "school": "ASSOCIACIO DIVERJOC FONT D'EN FARGAS",
-      "city": "BARCELONA - BARCELONÈS - 08914 BADALONA",
-      "source": "Feina Activa",
-      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92325234",
-      "snippet": "Diverjoc busca vetlladors/es per donar suport i acompanyament a un/a infant durant una activitat extraescolar a l'Escola Progrés.",
-      "created": "1789994311638",
-      "expires": "2026-12-20T12:38:31.637Z",
-      "automatic": true
-    },
-    {
-      "id": "fa_FA92325194",
-      "title": "DOCENTE DE PINTURA - INFANTIL",
-      "school": "Nascor Formación SLU",
-      "city": "GIRONA - ALT EMPORDÀ - 17600 FIGUERES",
-      "source": "Feina Activa",
-      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92325194",
-      "snippet": "Nascor Formación es una empresa referente a nivel nacional en el ámbito de la consultoría de formación y recursos humanos. Ofrecemos servicios integrales orientados al desarrollo del talento y al aprendizaje continuo, colaborando con administraciones públicas, entidades y organizaciones de todo el territorio. Actualmen",
-      "created": "1789986094223",
-      "expires": "2026-12-20T10:21:34.222Z",
-      "automatic": true
-    },
-    {
-      "id": "fa_FA92325166",
-      "title": "MONITOR/MONITORA ACOLLIDA MATINAL BCN",
-      "school": "TENO CATERING",
-      "city": "BARCELONA - BARCELONÈS - 08017 BARCELONA",
-      "source": "Feina Activa",
-      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92325166",
-      "snippet": "Cerquem un/a monitor/monitora per fer l’acollida matinal d’una escola situada a Les Corts. Grup d'infantil i primària.",
-      "created": "1789977588713",
-      "expires": "2026-12-20T07:59:48.712Z",
-      "automatic": true
-    },
-    {
-      "id": "fa_FA92325162",
-      "title": "DOCENTE DE PINTURA - INFANTIL",
-      "school": "Nascor Formación SLU",
-      "city": "GIRONA - ALT EMPORDÀ - 17600 FIGUERES",
-      "source": "Feina Activa",
-      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92325162",
-      "snippet": "Nascor Formación es una empresa referente a nivel nacional en el ámbito de la consultoría de formación y recursos humanos. Ofrecemos servicios integrales orientados al desarrollo del talento y al aprendizaje continuo, colaborando con administraciones públicas, entidades y organizaciones de todo el territorio. Actualmen",
-      "created": "1789976688413",
-      "expires": "2026-12-20T07:44:48.412Z",
-      "automatic": true
-    },
-    {
-      "id": "fa_FA92325148",
-      "title": "MONITOR/MONITORA ACTIVITATS EXTRAESCOLARS - SANT JOAN DE LES ABADESSES",
-      "school": "MECA CENTRE S.L.",
-      "city": "GIRONA - RIPOLLÈS - 17860 SANT JOAN DE LES ABADESSES",
-      "source": "Feina Activa",
-      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92325148",
-      "snippet": "Cerquem un/a monitor/monitora. Candidat/a per impartir activitats extraescolars de robòtica educativa per a nens i nenes de primària. De tracte afable amb dots per la docència i amb responsabilitat pel treball amb nens i nenes.",
-      "created": "1789972525808",
-      "expires": "2026-12-20T06:38:30.531Z",
       "automatic": true
     }
   ]
