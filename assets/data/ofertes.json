@@ -1,20 +1,92 @@
 {
-  "checkedAt": "2026-12-20T20:13:11.637Z",
+  "checkedAt": "2026-12-21T23:10:18.803Z",
   "sources": {
     "feinaActiva": {
       "state": "ok",
-      "updatedAt": "2026-12-20T20:13:11.637Z",
-      "count": 174,
-      "reviewed": 669,
+      "updatedAt": "2026-12-21T23:10:18.803Z",
+      "count": 171,
+      "reviewed": 645,
       "url": "https://feinaactiva.gencat.cat/search/offers/list?jobCategory=08"
     },
     "sepe": {
       "state": "error",
-      "attemptedAt": "2026-12-20T20:13:11.637Z",
+      "attemptedAt": "2026-12-21T23:10:18.803Z",
       "message": "fetch failed"
     }
   },
   "jobs": [
+    {
+      "id": "fa_FA92331084",
+      "title": "TEI(TÈCNICS/ES EN EDUC. INFANTIL) SUPORT EDUCATIU DE MENJAR A ESCOLA BRESSOL (HOSPITALET DE LLOBREGAT)",
+      "school": "EMPRESA SECTOR EDUCATIU",
+      "city": "BARCELONA - BARCELONÈS - 08901 HOSPITALET DE LLOBREGAT, L'",
+      "source": "Feina Activa",
+      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92331084",
+      "snippet": "Cerquem Educadors/es Infantils, per cobrir les hores del menjador i descans de 3 escoles bressol municipals, a l'Hospitalet de Llobregat.",
+      "created": "1797856956133",
+      "expires": "2027-03-21T12:42:36.133Z",
+      "automatic": true
+    },
+    {
+      "id": "fa_FA92331078",
+      "title": "COORDINADOR/A EDUCATIU/IVA -VILADECANS-",
+      "school": "FABRA FORMACIÓ S.L.",
+      "city": "BARCELONA - BAIX LLOBREGAT - 08840 VILADECANS",
+      "source": "Feina Activa",
+      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92331078",
+      "snippet": "Es necessita un/a coordinador/a educatiu/iva per a gestió d'inscripcions, coordinació pedagògica dels diferents grups de suport educatiu, gestió, seguiment i avaluació dels infants a les diferents escoles on es realitza el projecte.",
+      "created": "1797855934716",
+      "expires": "2027-03-21T12:25:34.716Z",
+      "automatic": true
+    },
+    {
+      "id": "fa_FA92331070",
+      "title": "MONITORS/MONITORES DE MENJADOR (CORBERA DE LLOBREGAT)",
+      "school": "Empresa de càtering",
+      "city": "BARCELONA - BAIX LLOBREGAT - 08757 CORBERA DE LLOBREGAT",
+      "source": "Feina Activa",
+      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92331070",
+      "snippet": "Se sol·liciten monitors/monitores de menjador i dinamització de projecte.",
+      "created": "1797854040282",
+      "expires": "2027-03-21T11:54:00.282Z",
+      "automatic": true
+    },
+    {
+      "id": "fa_FA92331031",
+      "title": "EDUCADOR/A INFANTIL (TEI)",
+      "school": "Llar infants winnets SL",
+      "city": "BARCELONA - BARCELONÈS - 08901 HOSPITALET DE LLOBREGAT, L'",
+      "source": "Feina Activa",
+      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92331031",
+      "snippet": "Llar d'infants privada busca incorporar un/a educador/a infantil per a l’aula d’I0 (nadons de 0 a 1 any).",
+      "created": "1797841505938",
+      "expires": "2027-03-21T08:25:05.938Z",
+      "automatic": true
+    },
+    {
+      "id": "fa_FA92331009",
+      "title": "MONITOR/A PARA REFUERZO ESCOLAR",
+      "school": "Associació Educativa Tropezando con Suerte",
+      "city": "BARCELONA - VALLÈS OCCIDENTAL - 08110 MONTCADA I REIXAC",
+      "source": "Feina Activa",
+      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92331009",
+      "snippet": "Buscamos un/a monitor/monitora que pueda estar al frente de un grupo de refuerzo escolar de primaria.",
+      "created": "1797840515859",
+      "expires": "2027-03-21T08:08:35.859Z",
+      "automatic": true
+    },
+    {
+      "id": "fa_FA92331013",
+      "title": "MONITOR/A PARA REFUERZO ESCOLAR DE SECUNDARIA",
+      "school": "Associació Educativa Tropezando con Suerte",
+      "city": "BARCELONA - VALLÈS OCCIDENTAL - 08110 MONTCADA I REIXAC",
+      "source": "Feina Activa",
+      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92331013",
+      "snippet": "Buscamos un/a monitor/monitora para dar refuerzo escolar, a un grupo de secundaria, 2 días a la semana. HORARIO: lunes y jueves de 16h a 19.15h",
+      "created": "1797840320726",
+      "expires": "2027-03-21T08:05:20.726Z",
+      "automatic": true
+    },
     {
       "id": "fa_FA92331016",
       "title": "MONITOR/A DEPORTIVO/A PARA EXTRAESCOLAR DE VOLEY FEMENINO",
@@ -196,18 +268,6 @@
       "automatic": true
     },
     {
-      "id": "fa_FA92330943",
-      "title": "DIRECTOR/A EBM HOSPITALET DE LLOBREGAT",
-      "school": "CAVALL DE CARTRÓ S.L",
-      "city": "BARCELONA - BARCELONÈS - 08901 HOSPITALET DE LLOBREGAT, L'",
-      "source": "Feina Activa",
-      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330943",
-      "snippet": "Des de Serveis Educatius Cavall de Cartró estem en recerca d'un/a director/a per fer una suplència a una Escola Bressol Municipal situada a l'Hospitalet de Llobregat.",
-      "created": "1797577307714",
-      "expires": "2027-03-18T07:01:47.714Z",
-      "automatic": true
-    },
-    {
       "id": "fa_FA92330942",
       "title": "DIRECTOR/A DE LLEURE PER A CASAL D'ESTIU 2027",
       "school": "AFA ESCOLA BARRUFET",
@@ -337,18 +397,6 @@
       "snippet": "L’Associació l’Esquitx és una entitat sense ànim de lucre, ubicada al Casc Antic de Barcelona i declarada d’utilitat pública l’any 2014. L’entitat des del 1985 realitza una tasca d’educació i acompanyament dels infants del barri i les seves famílies, promovent el seu desenvolupament harmònic. L’entitat necessita incorp",
       "created": "1797491806916",
       "expires": "2027-03-17T07:16:46.916Z",
-      "automatic": true
-    },
-    {
-      "id": "fa_09202635080",
-      "title": "TÈCNIC/A D'EDUCACIÓ INFANTIL - 35080",
-      "school": "Oficina de Treball del SOC",
-      "city": "LLEIDA - NOGUERA - 25680 VALLFOGONA DE BALAGUER",
-      "source": "Feina Activa",
-      "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202635080",
-      "snippet": "Es requereix un/a monitor/a de llar d'infants per cobrir una baixa laboral. Formació en cicle superior d'infantil/tècnic d'infantil. Horari de 09:00 a 17:00 h. Incorporació immediata.",
-      "created": "1797491772768",
-      "expires": "2027-03-17T07:16:12.768Z",
       "automatic": true
     },
     {
@@ -661,18 +709,6 @@
       "snippet": "Es busquen persones responsables, dinàmiques i amb vocació educativa per treballar com a monitors/es de menjador escolar. Es valorarà disposar del títol de Monitor/a de Lleure, formació en primers auxilis i manipulació d'aliments, així com experiència prèvia amb infants. És imprescindible presentar el certificat negati",
       "created": "1796901709740",
       "expires": "2027-03-10T11:21:49.740Z",
-      "automatic": true
-    },
-    {
-      "id": "fa_FA92330359",
-      "title": "MONITORS/MONITORES D'ACOLLIDA MATINAL-BELLPUIG- LLEIDA",
-      "school": "FABRA FORMACIÓ S.L.",
-      "city": "LLEIDA - URGELL - 25262 BELLPUIG",
-      "source": "Feina Activa",
-      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330359",
-      "snippet": "Es necessiten Monitors/monitores per a un servei de monitoratge d'acollida matinal als centres educatius de Bellpuig, en horari de 8:00 a 9:00 hores, que garanteixi l'atenció, vigilància i cura dels infants abans de l'inici de la jornada escolar, en un entorn segur i adequat.",
-      "created": "1796818894171",
-      "expires": "2027-03-09T12:21:34.171Z",
       "automatic": true
     },
     {
@@ -1117,18 +1153,6 @@
       "snippet": "MONITORS/ES TRANSPORT ESCOLAR. DIFERENTS RUTES PEL MARESME",
       "created": "1794397259713",
       "expires": "2027-02-09T11:40:59.710Z",
-      "automatic": true
-    },
-    {
-      "id": "fa_FA92328542",
-      "title": "TEI(TÈCNICS/ES EN EDUC. INFANTIL) SUPORT EDUCATIU DE MENJAR A ESCOLA BRESSOL (HOSPITALET DE LLOBREGAT)",
-      "school": "CAVALL DE CARTRÓ S.L",
-      "city": "BARCELONA - BARCELONÈS - 08901 HOSPITALET DE LLOBREGAT, L'",
-      "source": "Feina Activa",
-      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92328542",
-      "snippet": "Cerquem Educadors/es Infantils, per cobrir les hores del menjador i descans de 3 escoles bressol municipals, a l'Hospitalet de Llobregat.",
-      "created": "1794233710693",
-      "expires": "2027-02-07T14:15:10.689Z",
       "automatic": true
     },
     {
@@ -2041,66 +2065,6 @@
       "snippet": "Es necessiten monitors/monitores d’extraescolars de mecanografia i robòtica a escoles de la zona de Santa Coloma i Anglès",
       "created": "1790150723259",
       "expires": "2026-12-22T08:05:23.258Z",
-      "automatic": true
-    },
-    {
-      "id": "fa_FA92325357",
-      "title": "MONITORS/ES DE GIMNASTICA RÍTMICA",
-      "school": "ASSOCIACIO DIVERJOC FONT D'EN FARGAS",
-      "city": "BARCELONA - BARCELONÈS - 08032 BARCELONA",
-      "source": "Feina Activa",
-      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92325357",
-      "snippet": "Busquem monitors/es de gimnàstica rítmica per dinamitzar una activitat extraescolar a l'Escola Aula Europea. La persona seleccionada serà responsable de preparar i desenvolupar sessions de rítmica adaptades a l'edat dels infants, fomentant la coordinació, la motricitat, la participació i el treball en equip.",
-      "created": "1790079404344",
-      "expires": "2026-12-21T12:16:44.343Z",
-      "automatic": true
-    },
-    {
-      "id": "fa_FA92325306",
-      "title": "MONITOR/MONITORA DE MENJADOR (BARBERÀ)",
-      "school": "Com a casa menjadors escolars S.L",
-      "city": "BARCELONA - VALLÈS OCCIDENTAL - 08210 BARBERÀ DEL VALLÈS",
-      "source": "Feina Activa",
-      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92325306",
-      "snippet": "Es necessita un/a monitor/monitora de menjador i dinamització de projectes",
-      "created": "1790071472188",
-      "expires": "2026-12-21T10:04:32.187Z",
-      "automatic": true
-    },
-    {
-      "id": "fa_FA92325302",
-      "title": "EXTRAESCOLAR DE MÚSICA",
-      "school": "ASSOCIACIO DIVERJOC FONT D'EN FARGAS",
-      "city": "BARCELONA - BARCELONÈS - 08032 BARCELONA",
-      "source": "Feina Activa",
-      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92325302",
-      "snippet": "Busquem un/a monitor/monitora de música per dinamitzar una activitat extraescolar a l'Escola Mas Casanovas, adreçada a infants. La persona seleccionada serà responsable de preparar i desenvolupar activitats musicals lúdiques i educatives, fomentant la participació, la creativitat i l'expressió musical dels infants. Es ",
-      "created": "1790071013940",
-      "expires": "2026-12-21T09:56:53.939Z",
-      "automatic": true
-    },
-    {
-      "id": "fa_FA92325265",
-      "title": "MONITORS/ES DE MENJADOR (TIANA)",
-      "school": "Com a casa menjadors escolars S.L",
-      "city": "BARCELONA - MARESME - 08916 TIANA",
-      "source": "Feina Activa",
-      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92325265",
-      "snippet": "Monitors/es de menjador i dinamització de projecte.",
-      "created": "1790061152964",
-      "expires": "2026-12-21T07:12:32.963Z",
-      "automatic": true
-    },
-    {
-      "id": "fa_FA92325251",
-      "title": "MONITORS/MONITORES DE MENJADOR ESCOLAR (SUPLENCIES) VILANOVA",
-      "school": "TENO CATERING",
-      "city": "BARCELONA - GARRAF - 08800 VILANOVA I LA GELTRÚ",
-      "source": "Feina Activa",
-      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92325251",
-      "snippet": "Es precisa incorporar a monitors/monitores per menjador escolar per cobrir suplències de dies puntuals, baixes mèdiques i/o permisos en centre ubicat en la zona de Vilanova i la Geltrú. Cerquem perfils polivalents que puguin estar a qualsevol curs d' infantil i primària. Horari de dilluns a divendres de 12,30 a 15 h.",
-      "created": "1790059905021",
-      "expires": "2026-12-21T06:51:45.020Z",
       "automatic": true
     }
   ]
