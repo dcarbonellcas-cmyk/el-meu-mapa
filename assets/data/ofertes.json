@@ -1,20 +1,68 @@
 {
-  "checkedAt": "2026-12-21T23:10:18.803Z",
+  "checkedAt": "2026-12-22T21:36:58.084Z",
   "sources": {
     "feinaActiva": {
       "state": "ok",
-      "updatedAt": "2026-12-21T23:10:18.803Z",
-      "count": 171,
-      "reviewed": 645,
+      "updatedAt": "2026-12-22T21:36:58.084Z",
+      "count": 169,
+      "reviewed": 650,
       "url": "https://feinaactiva.gencat.cat/search/offers/list?jobCategory=08"
     },
     "sepe": {
       "state": "error",
-      "attemptedAt": "2026-12-21T23:10:18.803Z",
+      "attemptedAt": "2026-12-22T21:36:58.084Z",
       "message": "fetch failed"
     }
   },
   "jobs": [
+    {
+      "id": "fa_09202635210",
+      "title": "MONITOR/A DE MENJADOR_35210",
+      "school": "Oficina de Treball del SOC",
+      "city": "BARCELONA - VALLÈS OCCIDENTAL - 08172 SANT CUGAT DEL VALLÈS",
+      "source": "Feina Activa",
+      "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202635210",
+      "snippet": "Empresa cooperativa ubicada a Sant Cugat del Vallès cerca un/a monitor/a de menjador per treballar a jornada parcial, durant 6 mesos. L’horari de treball és de dilluns a divendres de 14:30 a 15:30 hores. S'ofereix un salari brut mensual de 160 €, distribuït en 14 pagues.",
+      "created": "1797946657336",
+      "expires": "2027-03-22T13:37:37.336Z",
+      "automatic": true
+    },
+    {
+      "id": "fa_FA92331142",
+      "title": "EDUCADOR/A SOCIAL PEL PROGRAMA D'ACOLLIDA DE MOLLET DEL VALLÈS",
+      "school": "COOPERATIVA DOBLE VIA SCCL",
+      "city": "BARCELONA - VALLÈS ORIENTAL - 08100 MOLLET DEL VALLÈS",
+      "source": "Feina Activa",
+      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92331142",
+      "snippet": "Tindràs l'oportunitat de treballar, formar-te i créixer en l'àmbit professional en un entorn dinàmic. Som una cooperativa que aposta per les persones i estem compromesos amb la igualtat d'oportunitats i la igualtat de gènere. Estem buscant a un/a educador/a social pel programa d'acollida de Mollet del Vallès. El progra",
+      "created": "1797941061961",
+      "expires": "2027-03-22T12:04:21.961Z",
+      "automatic": true
+    },
+    {
+      "id": "fa_FA92331130",
+      "title": "COORDINADOR/A CENTRE OBERT (SIS)",
+      "school": "Associació l'Esquitx",
+      "city": "BARCELONA - BARCELONÈS - 08003 BARCELONA",
+      "source": "Feina Activa",
+      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92331130",
+      "snippet": "L’Associació l’Esquitx és una entitat sense ànim de lucre, ubicada al Casc Antic de Barcelona i declarada d’utilitat pública l’any 2014. L’entitat des del 1985 realitza una tasca d’educació i acompanyament dels infants del barri i les seves famílies, promovent el seu desenvolupament harmònic. L’entitat necessita incorp",
+      "created": "1797937500819",
+      "expires": "2027-03-22T11:05:00.819Z",
+      "automatic": true
+    },
+    {
+      "id": "fa_FA92331104",
+      "title": "MONITOR/A DE MENJADOR ESCOLAR",
+      "school": "Escola",
+      "city": "BARCELONA - VALLÈS ORIENTAL - 08100 MOLLET DEL VALLÈS",
+      "source": "Feina Activa",
+      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92331104",
+      "snippet": "Precisem incorporar un/a monitor/a de menjador per a una nova vacant al nostre Servei Migdia escolar de dilluns a divendres. La nova incorporació faria també de monitor/a de mecanografia.",
+      "created": "1797923011080",
+      "expires": "2027-03-22T07:03:31.080Z",
+      "automatic": true
+    },
     {
       "id": "fa_FA92331084",
       "title": "TEI(TÈCNICS/ES EN EDUC. INFANTIL) SUPORT EDUCATIU DE MENJAR A ESCOLA BRESSOL (HOSPITALET DE LLOBREGAT)",
@@ -280,18 +328,6 @@
       "automatic": true
     },
     {
-      "id": "fa_FA92330939",
-      "title": "MESTRE/A EN EDUCACIÓ INFANTIL (MEI) EBM LA POBLA DE MAFUMET",
-      "school": "CAVALL DE CARTRÓ S.L",
-      "city": "TARRAGONA - TARRAGONÈS - 43140 POBLA DE MAFUMET, LA",
-      "source": "Feina Activa",
-      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330939",
-      "snippet": "Des de Serveis Educatius Cavall de Cartró estem en recerca d'un/a mestre/a en educació infantil per treballar a una Escola Bressol Municipal situada a La Pobla de Mafumet.",
-      "created": "1797576953145",
-      "expires": "2027-03-18T06:55:53.145Z",
-      "automatic": true
-    },
-    {
       "id": "fa_FA92330927",
       "title": "BUSQUEM MONITORS/ES DE LLEURE!",
       "school": "DIVERSPORT SL",
@@ -301,18 +337,6 @@
       "snippet": "Busquem monitors/es de lleure. Persones dinàmiques, responsables, creatives i amb moltes ganes de fer que els infants gaudeixin d’unes jornades plenes de jocs, activitats, rialles i diversió!",
       "created": "1797523273755",
       "expires": "2027-03-17T16:01:13.755Z",
-      "automatic": true
-    },
-    {
-      "id": "fa_FA92330935",
-      "title": "TÈCNIC/A EN EDUCACIÓ INFANTIL (TEI) A LA POBLA DE MAFUMET",
-      "school": "CAVALL DE CARTRÓ S.L",
-      "city": "TARRAGONA - TARRAGONÈS - 43140 POBLA DE MAFUMET, LA",
-      "source": "Feina Activa",
-      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330935",
-      "snippet": "Des de Cavall de Cartró estem en recerca d'un/a Tècnic/a en Educació Infantil (TEI) per donar suport a l'hora del menjador i a l'aula, a la EBM L'Esquirol de La Pobla de Mafumet.",
-      "created": "1797522976488",
-      "expires": "2027-03-17T15:56:16.488Z",
       "automatic": true
     },
     {
@@ -388,18 +412,6 @@
       "automatic": true
     },
     {
-      "id": "fa_FA92330834",
-      "title": "COORDINADOR/A CENTRE OBERT (SIS)",
-      "school": "Associació l'Esquitx",
-      "city": "BARCELONA - BARCELONÈS - 08003 BARCELONA",
-      "source": "Feina Activa",
-      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330834",
-      "snippet": "L’Associació l’Esquitx és una entitat sense ànim de lucre, ubicada al Casc Antic de Barcelona i declarada d’utilitat pública l’any 2014. L’entitat des del 1985 realitza una tasca d’educació i acompanyament dels infants del barri i les seves famílies, promovent el seu desenvolupament harmònic. L’entitat necessita incorp",
-      "created": "1797491806916",
-      "expires": "2027-03-17T07:16:46.916Z",
-      "automatic": true
-    },
-    {
       "id": "fa_09202634961",
       "title": "MONITOR/-A EN MENJADOR ESCOLAR",
       "school": "Oficina de Treball del SOC",
@@ -445,18 +457,6 @@
       "snippet": "Es precisa incorporar a monitors/monitores de menjador escolar per cobrir baixes de curta i llarga durada i suplències de dies puntuals en centres ubicats en la zona de Gavà. Cerquem perfils polivalents que puguin estar a qualsevol curs d' infantil i primària. Jornada parcial de 12.30 a 15 h. de dilluns a divendres seg",
       "created": "1797421084446",
       "expires": "2027-03-16T11:38:04.446Z",
-      "automatic": true
-    },
-    {
-      "id": "fa_FA92330788",
-      "title": "EDUCADOR/A/I SOCIAL SIS VILAFRANCA DEL PENEDÈS",
-      "school": "ACTUA SCCL",
-      "city": "BARCELONA - ALT PENEDÈS - 08720 VILAFRANCA DEL PENEDÈS",
-      "source": "Feina Activa",
-      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330788",
-      "snippet": "Es busca cobrir una vacant de Educador/a/i Social al SIS de Vilafranca del Penedès, per cobrir una baixa de maternitat. En aquest SIS s'atenen a infants i adolescents (3 a 16 anys) juntament amb les seves famílies.",
-      "created": "1797420645088",
-      "expires": "2027-03-16T11:30:45.088Z",
       "automatic": true
     },
     {
@@ -2041,30 +2041,6 @@
       "snippet": "Se sol·licita un/a professor/a d'anglès extraescolar a Mataró. Es tracta d'una feina per hores en què es treballa donant classes entre 1 i 4 dies a la setmana. Els centres de primària es troben a Mataró. El curs d'extraescolars és de setembre/octubre a maig/juny . Els alumnes són d'infantil i primària (d'entre 3 a 11 a",
       "created": "1790317627492",
       "expires": "2026-12-24T06:27:07.491Z",
-      "automatic": true
-    },
-    {
-      "id": "fa_FA92325398",
-      "title": "MONITORS/MONITORES D’EXTRAESCOLARS DE MECANOGRAFIA I ROBÒTICA PER TORROELLA I VOLTANTS",
-      "school": "MECA CENTRE S.L.",
-      "city": "GIRONA - BAIX EMPORDÀ - 17257 TORROELLA DE MONTGRÍ",
-      "source": "Feina Activa",
-      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92325398",
-      "snippet": "Es necessiten monitors/monitores d’extraescolars de mecanografia i robòtica a escoles de Torroella i voltants",
-      "created": "1790150949985",
-      "expires": "2026-12-22T08:09:09.985Z",
-      "automatic": true
-    },
-    {
-      "id": "fa_FA92325396",
-      "title": "MONITORS/MONITORES D’EXTRAESCOLARS DE MECANOGRAFIA I ROBÒTICA PER SANTA COLOMA I ANGLÈS",
-      "school": "MECA CENTRE S.L.",
-      "city": "GIRONA - SELVA - 17430 SANTA COLOMA DE FARNERS",
-      "source": "Feina Activa",
-      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92325396",
-      "snippet": "Es necessiten monitors/monitores d’extraescolars de mecanografia i robòtica a escoles de la zona de Santa Coloma i Anglès",
-      "created": "1790150723259",
-      "expires": "2026-12-22T08:05:23.258Z",
       "automatic": true
     }
   ]
