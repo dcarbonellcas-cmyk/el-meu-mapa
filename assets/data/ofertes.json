@@ -1,16 +1,16 @@
 {
-  "checkedAt": "2026-12-23T21:25:59.745Z",
+  "checkedAt": "2026-12-24T21:22:40.270Z",
   "sources": {
     "feinaActiva": {
       "state": "ok",
-      "updatedAt": "2026-12-23T21:25:59.745Z",
-      "count": 167,
-      "reviewed": 652,
+      "updatedAt": "2026-12-24T21:22:40.270Z",
+      "count": 164,
+      "reviewed": 650,
       "url": "https://feinaactiva.gencat.cat/search/offers/list?jobCategory=08"
     },
     "sepe": {
       "state": "error",
-      "attemptedAt": "2026-12-23T21:25:59.745Z",
+      "attemptedAt": "2026-12-24T21:22:40.270Z",
       "message": "fetch failed"
     }
   },
@@ -1120,18 +1120,6 @@
       "automatic": true
     },
     {
-      "id": "fa_FA92328929",
-      "title": "MONITORS/ MONITORES MENJADOR ESCOLAR - SUPLÈNCIES",
-      "school": "La Xarranca, fundació socioeducativa privada",
-      "city": "BARCELONA - BAGES - 08240 MANRESA",
-      "source": "Feina Activa",
-      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92328929",
-      "snippet": "Cerquem monitors/monitores de menjador per a la realització de suplències. Escoles zona de Manresa i rodalies. Disponibilitat immediata per treballar de dilluns a divendres de 12:30 a 15h (tots els dies o només dies esporàdics).",
-      "created": "1794814517411",
-      "expires": "2027-02-14T07:35:17.407Z",
-      "automatic": true
-    },
-    {
       "id": "fa_FA92328798",
       "title": "MONITORS/MONITORES DE MENJADOR - BADALONA",
       "school": "ARAMARK",
@@ -1993,30 +1981,6 @@
       "snippet": "Activa, empresa líder en serveis educatius a centres escolars, cerca Monitor/a per incorporar-se al nostre equip durant el curs escolar 26-27 a un centre educatiu de Santa Coloma de Gramenet. Busquem persones dinàmiques, responsables i amb vocació educativa per dinamitzar activitats adreçades a infants d'Educació Infan",
       "created": "1790575671960",
       "expires": "2026-12-27T06:07:51.960Z",
-      "automatic": true
-    },
-    {
-      "id": "fa_FA92325597",
-      "title": "MONITOR/MONITORA DE SUPORT EN LLAR D'INFANTS",
-      "school": "TENO CATERING",
-      "city": "BARCELONA - VALLÈS ORIENTAL - 08150 PARETS DEL VALLÈS",
-      "source": "Feina Activa",
-      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92325597",
-      "snippet": "Cerquem un/a monitor/monitora per fer suport en una llar d'infants a l'hora de la migdiada amb el grup d'I2.",
-      "created": "1790335150447",
-      "expires": "2026-12-24T11:19:10.446Z",
-      "automatic": true
-    },
-    {
-      "id": "fa_FA92325496",
-      "title": "PROFESSOR/A D'ANGLÈS EXTRAESCOLAR - MATARÓ",
-      "school": "Advance Language Training Services, S.L.",
-      "city": "BARCELONA - MARESME - 08302 MATARÓ",
-      "source": "Feina Activa",
-      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92325496",
-      "snippet": "Se sol·licita un/a professor/a d'anglès extraescolar a Mataró. Es tracta d'una feina per hores en què es treballa donant classes entre 1 i 4 dies a la setmana. Els centres de primària es troben a Mataró. El curs d'extraescolars és de setembre/octubre a maig/juny . Els alumnes són d'infantil i primària (d'entre 3 a 11 a",
-      "created": "1790317627492",
-      "expires": "2026-12-24T06:27:07.491Z",
       "automatic": true
     }
   ]
