@@ -2,7 +2,7 @@
   "sources": {
     "centres": {
       "state": "ok",
-      "updatedAt": "2026-12-26T20:15:06.531Z",
+      "updatedAt": "2026-12-27T20:51:15.066Z",
       "course": "2026/2027",
       "count": 3760,
       "concertCourse": "2024-2025",
@@ -11,14 +11,14 @@
     },
     "feinaActiva": {
       "state": "ok",
-      "updatedAt": "2026-12-26T20:15:06.531Z",
-      "count": 164,
+      "updatedAt": "2026-12-27T20:51:15.066Z",
+      "count": 163,
       "reviewed": 642,
       "url": "https://feinaactiva.gencat.cat/search/offers/list?jobCategory=08"
     },
     "sepe": {
       "state": "error",
-      "attemptedAt": "2026-12-26T20:15:06.531Z",
+      "attemptedAt": "2026-12-27T20:51:15.066Z",
       "message": "fetch failed"
     },
     "gmail": {
@@ -26,6 +26,6 @@
       "message": "Pendent d’autorització de Google i configuració de credencials privades."
     }
   },
-  "checkedAt": "2026-12-26T20:15:06.531Z",
+  "checkedAt": "2026-12-27T20:51:15.066Z",
   "schedule": "Diària a les 17:31 (Europe/Madrid)"
 }

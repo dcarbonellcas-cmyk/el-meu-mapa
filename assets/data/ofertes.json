@@ -1,16 +1,16 @@
 {
-  "checkedAt": "2026-12-26T20:15:06.531Z",
+  "checkedAt": "2026-12-27T20:51:15.066Z",
   "sources": {
     "feinaActiva": {
       "state": "ok",
-      "updatedAt": "2026-12-26T20:15:06.531Z",
-      "count": 164,
+      "updatedAt": "2026-12-27T20:51:15.066Z",
+      "count": 163,
       "reviewed": 642,
       "url": "https://feinaactiva.gencat.cat/search/offers/list?jobCategory=08"
     },
     "sepe": {
       "state": "error",
-      "attemptedAt": "2026-12-26T20:15:06.531Z",
+      "attemptedAt": "2026-12-27T20:51:15.066Z",
       "message": "fetch failed"
     }
   },
@@ -1969,18 +1969,6 @@
       "snippet": "Diverjoc busca incorporar un/a Coordinador/a d’activitats extraescolars per a un centre educatiu de Badalona La persona seleccionada serà responsable de la coordinació i supervisió de les activitats extraescolars, així com del seguiment de l’equip de monitors/es i de la comunicació amb el centre educatiu. Busquem una p",
       "created": "1790678065919",
       "expires": "2026-12-28T10:34:25.918Z",
-      "automatic": true
-    },
-    {
-      "id": "fa_FA92325671",
-      "title": "MONITOR/A CIÈNCIA SANTA COLOMA DE GRAMENET",
-      "school": "ACTIVIDADES FORMATIVAS SL",
-      "city": "BARCELONA - BARCELONÈS - 08921 SANTA COLOMA DE GRAMENET",
-      "source": "Feina Activa",
-      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92325671",
-      "snippet": "Activa, empresa líder en serveis educatius a centres escolars, cerca Monitor/a per incorporar-se al nostre equip durant el curs escolar 26-27 a un centre educatiu de Santa Coloma de Gramenet. Busquem persones dinàmiques, responsables i amb vocació educativa per dinamitzar activitats adreçades a infants d'Educació Infan",
-      "created": "1790575671960",
-      "expires": "2026-12-27T06:07:51.960Z",
       "automatic": true
     }
   ]
