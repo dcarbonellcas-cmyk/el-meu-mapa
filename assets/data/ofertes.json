@@ -1,20 +1,92 @@
 {
-  "checkedAt": "2026-12-27T20:51:15.066Z",
+  "checkedAt": "2026-12-29T00:42:06.543Z",
   "sources": {
     "feinaActiva": {
       "state": "ok",
-      "updatedAt": "2026-12-27T20:51:15.066Z",
-      "count": 163,
-      "reviewed": 642,
+      "updatedAt": "2026-12-29T00:42:06.543Z",
+      "count": 157,
+      "reviewed": 630,
       "url": "https://feinaactiva.gencat.cat/search/offers/list?jobCategory=08"
     },
     "sepe": {
       "state": "error",
-      "attemptedAt": "2026-12-27T20:51:15.066Z",
+      "attemptedAt": "2026-12-29T00:42:06.543Z",
       "message": "fetch failed"
     }
   },
   "jobs": [
+    {
+      "id": "fa_FA92331320",
+      "title": "MONITOR/MONITORA DE MENJADOR",
+      "school": "Escola Proa",
+      "city": "BARCELONA - BARCELONÈS - 08014 BARCELONA",
+      "source": "Feina Activa",
+      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92331320",
+      "snippet": "Cerquem un/a monitor/monitora de menjador per l'espai Migdia del curs 2026-2027. Incorporació immediata gener 2027.",
+      "created": "1798462063063",
+      "expires": "2027-03-28T12:47:43.063Z",
+      "automatic": true
+    },
+    {
+      "id": "fa_FA92331312",
+      "title": "COORDINADOR/A CENTRE OBERT (SIS)",
+      "school": "Associació l'Esquitx",
+      "city": "BARCELONA - BARCELONÈS - 08003 BARCELONA",
+      "source": "Feina Activa",
+      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92331312",
+      "snippet": "L’Associació l’Esquitx és una entitat sense ànim de lucre, ubicada al Casc Antic de Barcelona i declarada d’utilitat pública l’any 2014. L’entitat des del 1985 realitza una tasca d’educació i acompanyament dels infants del barri i les seves famílies, promovent el seu desenvolupament harmònic. L’entitat necessita incorp",
+      "created": "1798459643362",
+      "expires": "2027-03-28T12:07:23.362Z",
+      "automatic": true
+    },
+    {
+      "id": "fa_FA92331309",
+      "title": "MONITOR/A -PROFESSOR/A PER TALLERS D'ESTUDI ESCOLES DE SECUNDARIA ZONA PALAFRUGELL",
+      "school": "MECA CENTRE S.L",
+      "city": "GIRONA - BAIX EMPORDÀ - 17200 PALAFRUGELL",
+      "source": "Feina Activa",
+      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92331309",
+      "snippet": "Busquem monitors/es i professors/es per impartir tallers d’estudi i reforç escolar a alumnes d’educació secundària en centres educatius de la zona de Palafrugell.",
+      "created": "1798455974334",
+      "expires": "2027-03-28T11:06:14.334Z",
+      "automatic": true
+    },
+    {
+      "id": "fa_FA92331276",
+      "title": "MONITORS/ MONITORES MENJADOR ESCOLAR - SUPLÈNCIES",
+      "school": "La Xarranca, fundació socioeducativa privada",
+      "city": "BARCELONA - BAGES - 08240 MANRESA",
+      "source": "Feina Activa",
+      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92331276",
+      "snippet": "Cerquem monitors/monitores de menjador per a la realització de suplències. Escoles zona de Manresa i rodalies. Disponibilitat immediata per treballar de dilluns a divendres de 12:30 a 15h (tots els dies o només dies esporàdics).",
+      "created": "1798443419219",
+      "expires": "2027-03-28T07:36:59.219Z",
+      "automatic": true
+    },
+    {
+      "id": "fa_FA92331250",
+      "title": "MONITOR/MONITORA ESPAI MIGDIA ESCOLA A CALELLA.",
+      "school": "SANED",
+      "city": "BARCELONA - MARESME - 08370 CALELLA",
+      "source": "Feina Activa",
+      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92331250",
+      "snippet": "Es precisa un/a monitor/monitora de menjador escolar pel curs 2026-27.",
+      "created": "1798442520073",
+      "expires": "2027-03-28T07:22:00.073Z",
+      "automatic": true
+    },
+    {
+      "id": "fa_FA92331265",
+      "title": "MONITORS/MONITORES DE MENJADORS ESCOLARS (SUPLÈNCIES) VILAFRANCA",
+      "school": "TENO CATERING",
+      "city": "BARCELONA - ALT PENEDÈS - 08720 VILAFRANCA DEL PENEDÈS",
+      "source": "Feina Activa",
+      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92331265",
+      "snippet": "Precisem incorporar a monitors/monitores per menjadors escolars per cobrir suplències de dies puntuals, dies de permís, baixes de curta i llarga en centres ubicats en la zona del Penedès (Vilafranca, Sant Marçal, La Granada, Pacs del Penedès, Subirats).",
+      "created": "1798442218093",
+      "expires": "2027-03-28T07:16:58.093Z",
+      "automatic": true
+    },
     {
       "id": "fa_09202635547",
       "title": "TÈCNIC/A D'EDUCACIÓ INFANTIL",
@@ -76,18 +148,6 @@
       "automatic": true
     },
     {
-      "id": "fa_FA92331130",
-      "title": "COORDINADOR/A CENTRE OBERT (SIS)",
-      "school": "Associació l'Esquitx",
-      "city": "BARCELONA - BARCELONÈS - 08003 BARCELONA",
-      "source": "Feina Activa",
-      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92331130",
-      "snippet": "L’Associació l’Esquitx és una entitat sense ànim de lucre, ubicada al Casc Antic de Barcelona i declarada d’utilitat pública l’any 2014. L’entitat des del 1985 realitza una tasca d’educació i acompanyament dels infants del barri i les seves famílies, promovent el seu desenvolupament harmònic. L’entitat necessita incorp",
-      "created": "1797937500819",
-      "expires": "2027-03-22T11:05:00.819Z",
-      "automatic": true
-    },
-    {
       "id": "fa_FA92331104",
       "title": "MONITOR/A DE MENJADOR ESCOLAR",
       "school": "Escola",
@@ -109,18 +169,6 @@
       "snippet": "Cerquem Educadors/es Infantils, per cobrir les hores del menjador i descans de 3 escoles bressol municipals, a l'Hospitalet de Llobregat.",
       "created": "1797856956133",
       "expires": "2027-03-21T12:42:36.133Z",
-      "automatic": true
-    },
-    {
-      "id": "fa_FA92331078",
-      "title": "COORDINADOR/A EDUCATIU/IVA -VILADECANS-",
-      "school": "FABRA FORMACIÓ S.L.",
-      "city": "BARCELONA - BAIX LLOBREGAT - 08840 VILADECANS",
-      "source": "Feina Activa",
-      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92331078",
-      "snippet": "Es necessita un/a coordinador/a educatiu/iva per a gestió d'inscripcions, coordinació pedagògica dels diferents grups de suport educatiu, gestió, seguiment i avaluació dels infants a les diferents escoles on es realitza el projecte.",
-      "created": "1797855934716",
-      "expires": "2027-03-21T12:25:34.716Z",
       "automatic": true
     },
     {
@@ -676,18 +724,6 @@
       "automatic": true
     },
     {
-      "id": "fa_FA92330570",
-      "title": "MONITOR/MONITORA REFORÇ ESCOLAR TARDES-VILADECANS",
-      "school": "FABRA FORMACIÓ S.L.",
-      "city": "BARCELONA - BAIX LLOBREGAT - 08840 VILADECANS",
-      "source": "Feina Activa",
-      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330570",
-      "snippet": "Busquem un/a monitor/monitora per a realitzar reforç escolar a alumnat d'Educació Primària a un centre educatiu de la població de Viladecans.",
-      "created": "1796994586423",
-      "expires": "2027-03-11T13:09:46.423Z",
-      "automatic": true
-    },
-    {
       "id": "fa_FA92330535",
       "title": "VETLLADORS/ES (MONITORS/MONITORES DE SUPORT)",
       "school": "Associació Educativa Tropezando con Suerte",
@@ -709,30 +745,6 @@
       "snippet": "Busquem dos/dues monitors/monitores referents de grup per a un casal de Nadal al Districte de Nou Barris (Barcelona), adreçat a infants, de 3 a 12 anys, en situació de vulnerabilitat.",
       "created": "1796988796462",
       "expires": "2027-03-11T11:33:16.462Z",
-      "automatic": true
-    },
-    {
-      "id": "fa_09202634588",
-      "title": "MONITORS/ES DE LLEURE",
-      "school": "Oficina de Treball del SOC",
-      "city": "BARCELONA - MARESME - 08320 MASNOU, EL",
-      "source": "Feina Activa",
-      "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202634588",
-      "snippet": "Es necessiten 2 monitors/es de lleure per dinamitzar l’activitat del Tió Gegant del Masnou el 19 de desembre, de 11 a 14 h. Les funcions principals seran l’animació i l’acompanyament dels infants, garantint el bon desenvolupament de l’activitat. Es requereix titulació de monitor/a de lleure, domini oral del català i ce",
-      "created": "1796987695003",
-      "expires": "2027-03-11T11:14:55.003Z",
-      "automatic": true
-    },
-    {
-      "id": "fa_FA92330500",
-      "title": "MONITOR/MONITORA REFORÇ ESCOLAR TARDES-GAVÀ (BAIX LLOBREGAT)",
-      "school": "FABRA FORMACIÓ S.L.",
-      "city": "BARCELONA - BAIX LLOBREGAT - 08850 GAVÀ",
-      "source": "Feina Activa",
-      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330500",
-      "snippet": "Busquem un/a monitor/monitora per a realitzar reforç escolar a alumnat d'Educació Primària a un centre educatiu de la població de Gavà (Baix Llobregat). Horari: 16:30-19:00h de dilluns a dijous",
-      "created": "1796978165188",
-      "expires": "2027-03-11T08:36:05.188Z",
       "automatic": true
     },
     {
@@ -769,30 +781,6 @@
       "snippet": "A través de CaixaProinfància, a la Fundació ”la Caixa” treballem per oferir una vida millor a infants i adolescents que viuen en entorns desafavorits, a través d’un model d’acció social i educativa que ajuda a impulsar-ne la integració social, i la de les seves famílies. Dins del programa prestem diferents serveis com ",
       "created": "1796813214872",
       "expires": "2027-03-09T10:46:54.872Z",
-      "automatic": true
-    },
-    {
-      "id": "fa_FA92330318",
-      "title": "PERSONAL TÈCNIC SUPERIOR EN EDUCACIÓ INFANTIL (TEI) – EQUIP DE SUPORT I CORRETORNS A ESCOLES BRESSOL (SANTS-MONTJUÏC)",
-      "school": "",
-      "city": "BARCELONA - BARCELONÈS - 08038 BARCELONA",
-      "source": "Feina Activa",
-      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330318",
-      "snippet": "Impulsa la teva trajectòria a l'educació viva de Sants-Montjuïc! Hola! Tens vocació per la petita infància i vols formar part de la xarxa pública d'escoles bressol de Barcelona? A Grup EULEN (Àrea Sociosanitària) obrim convocatòria per incorporar 3 professionals d'Educació Infantil (TEI) a l'equip de suport i corretorn",
-      "created": "1796649944964",
-      "expires": "2027-03-07T13:25:44.964Z",
-      "automatic": true
-    },
-    {
-      "id": "fa_FA92330317",
-      "title": "TÈCNICS/QUES EN EDUCACIÓ INFANTIL -CORRETORNS- ESCOLA BRESSOL (CIUTAT VELLA)",
-      "school": "",
-      "city": "BARCELONA - BARCELONÈS - 08001 BARCELONA",
-      "source": "Feina Activa",
-      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330317",
-      "snippet": "Suma el teu talent a l'educació pública de petita infància A Grup EULEN (Àrea Sociosanitària) t'oferim l'oportunitat de formar part d'un dels projectes educatius més consolidats i reconeguts de la ciutat: la xarxa d'Escoles Bressol Municipals de Barcelona. El servei de Suport Educatiu i Corretorns al Districte de Ciuta",
-      "created": "1796646464628",
-      "expires": "2027-03-07T12:27:44.628Z",
       "automatic": true
     },
     {
@@ -940,18 +928,6 @@
       "automatic": true
     },
     {
-      "id": "fa_FA92329717",
-      "title": "COORDINADOR/A EDUCATIU/IVA -GAVÀ- (BAIX LLOBREGAT)",
-      "school": "FABRA FORMACIÓ S.L.",
-      "city": "BARCELONA - BAIX LLOBREGAT - 08850 GAVÀ",
-      "source": "Feina Activa",
-      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92329717",
-      "snippet": "Es necessita un/a coordinador/a educatiu/iva per a gestió d'inscripcions, coordinació pedagògica dels diferents grups de suport educatiu, gestió, seguiment i avaluació dels infants a les diferents escoles on es realitza el projecte.",
-      "created": "1795689242759",
-      "expires": "2027-02-24T10:34:02.759Z",
-      "automatic": true
-    },
-    {
       "id": "fa_FA92329585",
       "title": "MONITOR/MONITORA ESPAI MIGDIA ESCOLA A LLAVANERES.",
       "school": "SANED",
@@ -985,18 +961,6 @@
       "snippet": "Busquem educador/a social. Es requereix una persona amb titulació de Grau o Diplomatura en Educació Social amb experiència en l'àmbit de la intervenció socioeducativa amb infants i adolescents. Es valorarà especialment l'experiència o els coneixements en l'acompanyament a infants i famílies en situació de vulnerabilita",
       "created": "1795525040756",
       "expires": "2027-02-22T12:57:20.756Z",
-      "automatic": true
-    },
-    {
-      "id": "fa_FA92329523",
-      "title": "MONITORS/MONITORES REFORÇ EDUCATIU- EDUCACIÓ PRIMÀRIA- (REUS-TARRAGONA))",
-      "school": "FABRA FORMACIÓ S.L.",
-      "city": "TARRAGONA - BAIX CAMP - 43200 REUS",
-      "source": "Feina Activa",
-      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92329523",
-      "snippet": "Busquem persones amb experiència com a professors/professores de reforç escolar a alumnes educació primària per a dur a terme centres educatius de la ciutat de REUS (Tarragona).",
-      "created": "1795524999389",
-      "expires": "2027-02-22T12:56:39.389Z",
       "automatic": true
     },
     {
@@ -1933,42 +1897,6 @@
       "snippet": "Es necessiten docents d'anglès d'extraescolars Barcelona (migdia)",
       "created": "1790772790123",
       "expires": "2026-12-29T12:53:10.123Z",
-      "automatic": true
-    },
-    {
-      "id": "fa_FA92325822",
-      "title": "MONITOR/MONITORA ACTIVITATS EXTRAESCOLARS - PEL RIPOLLES",
-      "school": "MECA CENTRE S.L.",
-      "city": "GIRONA - RIPOLLÈS - 17860 RIPOLL",
-      "source": "Feina Activa",
-      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92325822",
-      "snippet": "Cerquem un/a monitor/monitora. Candidat/a per impartir activitats extraescolars de robòtica educativa LEGO per a nens i nenes de primària. De tracte afable amb dots per la docència i amb responsabilitat pel treball amb nens i nenes.",
-      "created": "1790683807253",
-      "expires": "2026-12-28T12:10:07.252Z",
-      "automatic": true
-    },
-    {
-      "id": "fa_FA92325820",
-      "title": "MONITOR/MONITORA D’ACTIVITAT EXTRAESCOLAR - ALT EMPORDÀ",
-      "school": "MECA CENTRE S.L.",
-      "city": "GIRONA - ALT EMPORDÀ - 17472 ARMENTERA, L'",
-      "source": "Feina Activa",
-      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92325820",
-      "snippet": "Busquem un/a monitor/a d’activitats extraescolars, amb experiència en el treball amb infants, per impartir activitats extraescolars, principalment de mecanografia i anglès, a la zona de L’Armentera durant el curs escolar 2026-2027. Les activitats estan adreçades a infants d’educació infaltil i primària. Busquem una per",
-      "created": "1790683725426",
-      "expires": "2026-12-28T12:08:45.426Z",
-      "automatic": true
-    },
-    {
-      "id": "fa_FA92325781",
-      "title": "COORDINADOR/A D'ACTIVITATS EXTRAESCOLARS",
-      "school": "ASSOCIACIO DIVERJOC FONT D'EN FARGAS",
-      "city": "BARCELONA - BARCELONÈS - 08012 BARCELONA",
-      "source": "Feina Activa",
-      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92325781",
-      "snippet": "Diverjoc busca incorporar un/a Coordinador/a d’activitats extraescolars per a un centre educatiu de Badalona La persona seleccionada serà responsable de la coordinació i supervisió de les activitats extraescolars, així com del seguiment de l’equip de monitors/es i de la comunicació amb el centre educatiu. Busquem una p",
-      "created": "1790678065919",
-      "expires": "2026-12-28T10:34:25.918Z",
       "automatic": true
     }
   ]
