@@ -1,20 +1,68 @@
 {
-  "checkedAt": "2026-12-29T00:42:06.543Z",
+  "checkedAt": "2026-12-29T22:18:06.702Z",
   "sources": {
     "feinaActiva": {
       "state": "ok",
-      "updatedAt": "2026-12-29T00:42:06.543Z",
-      "count": 157,
-      "reviewed": 630,
+      "updatedAt": "2026-12-29T22:18:06.702Z",
+      "count": 156,
+      "reviewed": 646,
       "url": "https://feinaactiva.gencat.cat/search/offers/list?jobCategory=08"
     },
     "sepe": {
       "state": "error",
-      "attemptedAt": "2026-12-29T00:42:06.543Z",
+      "attemptedAt": "2026-12-29T22:18:06.702Z",
       "message": "fetch failed"
     }
   },
   "jobs": [
+    {
+      "id": "fa_09202635786",
+      "title": "DIRECTOR/A D'ESCOLA BRESSOL",
+      "school": "Oficina de Treball del SOC",
+      "city": "BARCELONA - BARCELONÈS - 08901 HOSPITALET DE LLOBREGAT, L'",
+      "source": "Feina Activa",
+      "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202635786",
+      "snippet": "Director/a d'escola bressol municipal. Requisits: - Grau universitari en Mestre/a d'Educació Infantil. - Experiència en coordinació o direcció de centres un mínim de 24 mesos - Bon nivell de competències informàtiques. - Bon domini de les llengües vehiculars. Condicions laborals: - Jornada: completa, de 37,5 hores setm",
+      "created": "1798548204271",
+      "expires": "2027-03-29T12:43:24.271Z",
+      "automatic": true
+    },
+    {
+      "id": "fa_FA92331365",
+      "title": "MONITOR/MONITORA DE MENJADOR ESO",
+      "school": "Escola Proa",
+      "city": "BARCELONA - BARCELONÈS - 08014 BARCELONA",
+      "source": "Feina Activa",
+      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92331365",
+      "snippet": "Cerquem un/a monitor/monitora de menjador per l'espai Migdia del curs 2026-2027. Incorporació immediata gener 2027.",
+      "created": "1798544671182",
+      "expires": "2027-03-29T11:44:31.182Z",
+      "automatic": true
+    },
+    {
+      "id": "fa_09202635694",
+      "title": "TÈCNIC/A D'EDUCACIÓ INFANTIL - 35694",
+      "school": "Oficina de Treball del SOC",
+      "city": "LLEIDA - PALLARS JUSSÀ - 25500 POBLA DE SEGUR, LA",
+      "source": "Feina Activa",
+      "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202635694",
+      "snippet": "Tècnic/a en Educació Infantil amb la formació del CFGS en TEI. Nivell C1 de Català Contracte temporal Jornada Completa amb els descansos reglamentaris Horari de 9 a 15h",
+      "created": "1798530817963",
+      "expires": "2027-03-29T07:53:37.963Z",
+      "automatic": true
+    },
+    {
+      "id": "fa_FA92331327",
+      "title": "COORDINADOR/A EDUCATIU/IVA - CASTELLDEFELS-",
+      "school": "FABRA FORMACIÓ S.L.",
+      "city": "BARCELONA - BAIX LLOBREGAT - 08860 CASTELLDEFELS",
+      "source": "Feina Activa",
+      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92331327",
+      "snippet": "Es necessita un/a coordinador/a educatiu/iva per a gestió d'inscripcions, coordinació pedagògica dels diferents grups de suport educatiu, gestió, seguiment i avaluació dels infants a les diferents escoles on es realitza el projecte.",
+      "created": "1798525946458",
+      "expires": "2027-03-29T06:32:26.458Z",
+      "automatic": true
+    },
     {
       "id": "fa_FA92331320",
       "title": "MONITOR/MONITORA DE MENJADOR",
@@ -472,30 +520,6 @@
       "automatic": true
     },
     {
-      "id": "fa_FA92330858",
-      "title": "EDUCADOR/A PEL CENTRE OBERT - EL RACÓ AL BARRI DE LA MINA (SANT ADRIÀ DE BESÒS)",
-      "school": "Casal dels Infants",
-      "city": "BARCELONA - BARCELONÈS - 08015 BARCELONA",
-      "source": "Feina Activa",
-      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330858",
-      "snippet": "Busquem incorporar un/a educador/a compromesa amb l’educació i l’acompanyament socioeducatiu d’infants i famílies en situació de vulnerabilitat social. La persona s’encarregarà de planificar, desenvolupar i avaluar accions socioeducatives, amb un treball coordinat amb l’equip educatiu i la xarxa de serveis del territor",
-      "created": "1797497360364",
-      "expires": "2027-03-17T08:49:20.364Z",
-      "automatic": true
-    },
-    {
-      "id": "fa_FA92330857",
-      "title": "SUBSTITUCIÓ EDUCADOR/A PER LA LÍNIA 0-6 DE LA XARXA MÉS INFÀNCIA DEL BARRI BESÒS I EL MARESME (BARCELONA)",
-      "school": "Casal dels Infants",
-      "city": "BARCELONA - BARCELONÈS - 08911 BADALONA",
-      "source": "Feina Activa",
-      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92330857",
-      "snippet": "Busquem un/a educador/a per cobrir una baixa mèdica, que pugui afavorir la inclusió, l’autonomia i el desenvolupament personal i social d’infants i famílies en situació de vulnerabilitat, mitjançant l’acompanyament i la intervenció socioeducativa individual i grupal. El Casal dels Infants acompanya i dona suport a més ",
-      "created": "1797497223445",
-      "expires": "2027-03-17T08:47:03.445Z",
-      "automatic": true
-    },
-    {
       "id": "fa_09202634961",
       "title": "MONITOR/-A EN MENJADOR ESCOLAR",
       "school": "Oficina de Treball del SOC",
@@ -685,18 +709,6 @@
       "snippet": "Necessitem incorporar 5 directors/es de lleure al Casal de Nadal a Cubelles.",
       "created": "1797235532976",
       "expires": "2027-03-14T08:05:32.976Z",
-      "automatic": true
-    },
-    {
-      "id": "fa_09202634747",
-      "title": "MONITOR/A ESPORTIU/VA DE NATACIÓ",
-      "school": "Oficina de Treball del SOC",
-      "city": "BARCELONA - VALLÈS OCCIDENTAL - 08221 TERRASSA",
-      "source": "Feina Activa",
-      "url": "https://feinaactiva.gencat.cat/search/offers/detail/09202634747",
-      "snippet": "Centre esportiu de Terrassa cerca monitor/a de natació per impartir classes a nadons i infants. Es requereix titulació de socorrista aquàtic i coneixements pedagògics.",
-      "created": "1797233752735",
-      "expires": "2027-03-14T07:35:52.735Z",
       "automatic": true
     },
     {
@@ -1873,30 +1885,6 @@
       "snippet": "T'agrada treballar amb infants i t'apassiona el món del patinatge? T'estem buscant! Estem cercant monitors/monitores de lleure-extraescolar de patinatge.",
       "created": "1790839191944",
       "expires": "2026-12-30T07:19:51.943Z",
-      "automatic": true
-    },
-    {
-      "id": "fa_FA92325946",
-      "title": "PROFESSORS/PROFESSORES D'ANGLÈS D'EXTRAESCOLARS - ZONA VILAMAJOR",
-      "school": "Advance Language Training Services, S.L.",
-      "city": "BARCELONA - VALLÈS ORIENTAL - 08458 SANT PERE DE VILAMAJOR",
-      "source": "Feina Activa",
-      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92325946",
-      "snippet": "Es necessiten professors/professores d'Anglès d'extraescolars.",
-      "created": "1790772966671",
-      "expires": "2026-12-29T12:56:06.670Z",
-      "automatic": true
-    },
-    {
-      "id": "fa_FA92325945",
-      "title": "PERSONAL DOCENT D'ANGLÈS D'EXTRAESCOLARS BARCELONA (MIGDIA)",
-      "school": "Advance Language Training Services, S.L.",
-      "city": "BARCELONA - BARCELONÈS - 08032 BARCELONA",
-      "source": "Feina Activa",
-      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92325945",
-      "snippet": "Es necessiten docents d'anglès d'extraescolars Barcelona (migdia)",
-      "created": "1790772790123",
-      "expires": "2026-12-29T12:53:10.123Z",
       "automatic": true
     }
   ]
