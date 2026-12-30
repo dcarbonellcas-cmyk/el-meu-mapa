@@ -1,20 +1,32 @@
 {
-  "checkedAt": "2026-12-29T22:18:06.702Z",
+  "checkedAt": "2026-12-30T23:35:27.186Z",
   "sources": {
     "feinaActiva": {
       "state": "ok",
-      "updatedAt": "2026-12-29T22:18:06.702Z",
-      "count": 156,
-      "reviewed": 646,
+      "updatedAt": "2026-12-30T23:35:27.186Z",
+      "count": 154,
+      "reviewed": 645,
       "url": "https://feinaactiva.gencat.cat/search/offers/list?jobCategory=08"
     },
     "sepe": {
       "state": "error",
-      "attemptedAt": "2026-12-29T22:18:06.702Z",
+      "attemptedAt": "2026-12-30T23:35:27.186Z",
       "message": "fetch failed"
     }
   },
   "jobs": [
+    {
+      "id": "fa_FA92331409",
+      "title": "COORDINADOR/A CENTRE OBERT (SIS)",
+      "school": "Associació l'Esquitx",
+      "city": "BARCELONA - BARCELONÈS - 08003 BARCELONA",
+      "source": "Feina Activa",
+      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92331409",
+      "snippet": "L’Associació l’Esquitx és una entitat sense ànim de lucre, ubicada al Casc Antic de Barcelona i declarada d’utilitat pública l’any 2014. L’entitat des del 1985 realitza una tasca d’educació i acompanyament dels infants del barri i les seves famílies, promovent el seu desenvolupament harmònic. L’entitat necessita incorp",
+      "created": "1798629754971",
+      "expires": "2027-03-30T11:22:34.971Z",
+      "automatic": true
+    },
     {
       "id": "fa_09202635786",
       "title": "DIRECTOR/A D'ESCOLA BRESSOL",
@@ -73,18 +85,6 @@
       "snippet": "Cerquem un/a monitor/monitora de menjador per l'espai Migdia del curs 2026-2027. Incorporació immediata gener 2027.",
       "created": "1798462063063",
       "expires": "2027-03-28T12:47:43.063Z",
-      "automatic": true
-    },
-    {
-      "id": "fa_FA92331312",
-      "title": "COORDINADOR/A CENTRE OBERT (SIS)",
-      "school": "Associació l'Esquitx",
-      "city": "BARCELONA - BARCELONÈS - 08003 BARCELONA",
-      "source": "Feina Activa",
-      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92331312",
-      "snippet": "L’Associació l’Esquitx és una entitat sense ànim de lucre, ubicada al Casc Antic de Barcelona i declarada d’utilitat pública l’any 2014. L’entitat des del 1985 realitza una tasca d’educació i acompanyament dels infants del barri i les seves famílies, promovent el seu desenvolupament harmònic. L’entitat necessita incorp",
-      "created": "1798459643362",
-      "expires": "2027-03-28T12:07:23.362Z",
       "automatic": true
     },
     {
@@ -1861,30 +1861,6 @@
       "snippet": "Buscamos monitor/a de patinaje para realizar una actividad extraescolar en una escuela de Barcelona (Sarrià) durante el curso escolar. La persona seleccionada será responsable de dinamizar la actividad, enseñar las bases del patinaje de forma progresiva y segura, acompañar al grupo durante las sesiones y fomentar un am",
       "created": "1790922713073",
       "expires": "2026-12-31T06:31:53.072Z",
-      "automatic": true
-    },
-    {
-      "id": "fa_FA92326023",
-      "title": "MONITORS/MONITORES DE LLEURE - TALLER D'ART",
-      "school": "ASSOCIACIO DIVERJOC FONT D'EN FARGAS",
-      "city": "BARCELONA - BARCELONÈS - 08013 BARCELONA",
-      "source": "Feina Activa",
-      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92326023",
-      "snippet": "Busquem monitors/monitores de Taller d’Art per dinamitzar activitats artístiques i creatives amb infants a l'Escola Fort Pienc de Barcelona. Dilluns de 16:30h a 17:30h.",
-      "created": "1790852196853",
-      "expires": "2026-12-30T10:56:36.852Z",
-      "automatic": true
-    },
-    {
-      "id": "fa_FA92325965",
-      "title": "MONITORS/MONITORES DE LLEURE – EXTRAESCOLAR DE PATINATGE",
-      "school": "ASSOCIACIO DIVERJOC FONT D'EN FARGAS",
-      "city": "BARCELONA - BARCELONÈS - 08041 BARCELONA",
-      "source": "Feina Activa",
-      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92325965",
-      "snippet": "T'agrada treballar amb infants i t'apassiona el món del patinatge? T'estem buscant! Estem cercant monitors/monitores de lleure-extraescolar de patinatge.",
-      "created": "1790839191944",
-      "expires": "2026-12-30T07:19:51.943Z",
       "automatic": true
     }
   ]
