@@ -1,16 +1,16 @@
 {
-  "checkedAt": "2026-12-30T23:35:27.186Z",
+  "checkedAt": "2026-12-31T22:01:21.706Z",
   "sources": {
     "feinaActiva": {
       "state": "ok",
-      "updatedAt": "2026-12-30T23:35:27.186Z",
-      "count": 154,
-      "reviewed": 645,
+      "updatedAt": "2026-12-31T22:01:21.706Z",
+      "count": 151,
+      "reviewed": 644,
       "url": "https://feinaactiva.gencat.cat/search/offers/list?jobCategory=08"
     },
     "sepe": {
       "state": "error",
-      "attemptedAt": "2026-12-30T23:35:27.186Z",
+      "attemptedAt": "2026-12-31T22:01:21.706Z",
       "message": "fetch failed"
     }
   },
@@ -229,18 +229,6 @@
       "snippet": "Se sol·liciten monitors/monitores de menjador i dinamització de projecte.",
       "created": "1797854040282",
       "expires": "2027-03-21T11:54:00.282Z",
-      "automatic": true
-    },
-    {
-      "id": "fa_FA92331031",
-      "title": "EDUCADOR/A INFANTIL (TEI)",
-      "school": "Llar infants winnets SL",
-      "city": "BARCELONA - BARCELONÈS - 08901 HOSPITALET DE LLOBREGAT, L'",
-      "source": "Feina Activa",
-      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92331031",
-      "snippet": "Llar d'infants privada busca incorporar un/a educador/a infantil per a l’aula d’I0 (nadons de 0 a 1 any).",
-      "created": "1797841505938",
-      "expires": "2027-03-21T08:25:05.938Z",
       "automatic": true
     },
     {
@@ -1837,30 +1825,6 @@
       "snippet": "Es necessiten monitors/es d’extraescolars de mecanografia i robòtica a escoles de Platja d'Aro i Sant Feliu de Guixols. Professor/a de Robòtica Educativa – Sant Feliu de Guíxols i Platja d’Aro.",
       "created": "1791270898852",
       "expires": "2027-01-04T07:14:58.849Z",
-      "automatic": true
-    },
-    {
-      "id": "fa_FA92326093",
-      "title": "EDUCADOR/A AMBIENTAL - MONTSENY A L'ESCOLA - LA GARRIGA",
-      "school": "Puntuajocs SL",
-      "city": "BARCELONA - VALLÈS ORIENTAL - 08530 GARRIGA, LA",
-      "source": "Feina Activa",
-      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92326093",
-      "snippet": "Busquem un/a Educador/a Ambiental per al programa \"El Montseny a l'Escola\" a la Garriga. T'encarregaràs de guiar les sortides de camp i fer els tallers didàctics a l'aula sobre la natura, l'aigua i els boscos. També faràs el seguiment i assessorament als mestres, a més de preparar els materials i la memòria anual.",
-      "created": "1790930357663",
-      "expires": "2026-12-31T08:39:17.662Z",
-      "automatic": true
-    },
-    {
-      "id": "fa_FA92326057",
-      "title": "MONITOR/A DE PATINAJE EN UNA ESCUELA DE BARCELONA (SARRIÀ)",
-      "school": "TEDI Gestión de Espacios Deportivos S.L.",
-      "city": "BARCELONA - BARCELONÈS - 08017 BARCELONA",
-      "source": "Feina Activa",
-      "url": "https://feinaactiva.gencat.cat/search/offers/detail/FA92326057",
-      "snippet": "Buscamos monitor/a de patinaje para realizar una actividad extraescolar en una escuela de Barcelona (Sarrià) durante el curso escolar. La persona seleccionada será responsable de dinamizar la actividad, enseñar las bases del patinaje de forma progresiva y segura, acompañar al grupo durante las sesiones y fomentar un am",
-      "created": "1790922713073",
-      "expires": "2026-12-31T06:31:53.072Z",
       "automatic": true
     }
   ]
